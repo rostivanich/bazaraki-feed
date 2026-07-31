@@ -1,0 +1,296 @@
+﻿About Bazaraki’s XML 
+XML file - is a way to integrate your website’s database with bazaraki by XML file format.
+XML file need to be hosted on your server and update on your side. 
+After you finished the XML you will need to put that link on settings page here: https://www.bazaraki.com/profile/settings/
+If you don’t see the XML settings, please write or call to your manager. 
+Our server will upload the XML file every hour and all changes will update on Bazaraki one hour and more, it depends on our moderators loading. 
+XML file structure
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <list-item>
+      … Ad #1
+    </list-item>
+  <list-item>
+      ... Ad #2
+    </list-item>
+  <list-item>
+      ...Ad #3 
+    </list-item>
+….
+ <list-item>
+      ...Ad #N 
+    </list-item>
+</root>
+
+
+Fields Format description:
+
+
+<list-item>
+      // It is a tag which includes fields for every ad, so every ad is in new <list-item>
+</list-item>
+
+
+Here is an example of XML file with only one ad:
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+    <list-item>
+   <last_update>yyyy-mm-dd h:m:s</last_update>
+        <external_id>1713452</external_id>
+         <images>
+                <list-item>http://yourdomain.com/images/1.jpg</list-item>
+        </images>
+        <status>active</status>
+        <rubric>682</rubric>
+        <district>12</district>
+        <description>rend house</description>
+        <price>900.00</price>
+        <phone_hide>0</phone_hide>
+        <negotiable_price>0</negotiable_price>
+        <exchange>0</exchange>
+        <attrs>
+            <type>1</type>
+            <pool>2</pool>
+            <parking>2</parking>
+            <air-conditioning>1</air-conditioning>
+            <number-of-bedrooms>3</number-of-bedrooms>
+            <number-of-bathrooms>2</number-of-bathrooms>
+            <postalcode>4152</postalcode>
+            <must-haves>1,2</must-haves>
+        </attrs>
+        <geometry></geometry>
+        <title>House</title>
+<chosen_phone></chosen_phone>
+<disallow_chat></disallow_chat>
+        <item_link></item_link>
+<video_upload_by_URL></video_upload_by_URL>
+    </list-item>
+
+
+
+
+Required fields
+If any field will be invalid or empty this ad cannot be posted via XML
+
+
+ <external_id>1713452</external_id>  - It is ad’s unique ID from your side (in your database)  This field is required. Important: You don’t need to generate it every time then you generate the XML!  All ads with new external_id will be moderated as new ones. If external_id of an existing ad on Bazaraki.com will be deleted from your XML file - it will be deleted from Bazaraki.com also.
+<status>active</status> 
+Ad’s status on Bazaraki.com, if this ad is new - you can only use "Active"
+
+
+Status possible values:
+    active - Will be published on Bazaraki and B2B website agents.bazaraki.com for Real estate categories
+active_b2b -  Will be published on B2B website agents.bazaraki.com for Real estate categories
+
+
+
+
+    archive - moves ad to archive (only for existing ads which was already uploaded to Bazaraki) 
+    remove - delete ad from Bazaraki (only for existing ads which was already uploaded to Bazaraki)
+
+
+
+
+<rubric>682</rubric>
+You can define only one <rubric> ID </rubric> for every ad
+
+
+It is Ad category ID on Bazaraki.com. You can find all IDs in the list of Category’s IDs:
+https://www.bazaraki.com/business-xml-guide/
+
+
+
+
+<district>5566</district>
+Location ID on Bazaraki.com. You can define only one for every Ad.
+You can find all IDs in the list of Locations IDs:
+https://www.bazaraki.com/business-xml-guide/#locations
+
+Here is all locations, postcodes and latitudes in JSON format: 
+https://www.bazaraki.com/api/items/all_cities_districts/
+
+
+
+
+Images
+Every ad can include from 0 to 16 images URLs. Business Premium and  Business Premium Plus can have 24 images.
+ 
+Available image formats: JPG, PNG
+
+
+ <images>
+                <list-item>http://yourdomain.com/images/1.jpg</list-item>
+        <list-item>http://yourdomain.com/images/2.jpg</list-item>
+…
+        <list-item>http://yourdomain.com/images/8.jpg</list-item>
+  </images>
+
+
+Note:
+Users should change the urls if they want to change an image. If they change only the image our system doesn't change the photos because there is no way to know about these changes, we upload photos only in the first time from the same urls .The system has to see a change in url path to understand that an image has changed
+We compare urls in our database and in user's file and if they are different we upload a new photo
+
+
+
+
+Ad attributes 
+Every category have a required list of attributes
+All attributes for every category listed here:
+https://www.bazaraki.com/business-xml-guide/
+
+
+In the list you need to find category and fill <attrs></attrs> tag like shown below
+
+
+  <attrs>
+            <Feature slug1>Key 1</Feature slug1>
+<Feature slug2>Key 2</Feature slug2>
+...
+<Feature slugN>Key N</Feature slugN>
+   </attrs>
+
+
+For example ( Category: Real estate / Houses, apartments to rent / Owner (ID 682) ): 
+
+
+   <attrs>
+            <type>1</type>
+            <pool>2</pool>
+            <parking>2</parking>
+            <air-conditioning>1</air-conditioning>
+            <number-of-bedrooms>3</number-of-bedrooms>
+            <number-of-bathrooms>2</number-of-bathrooms>
+            <postalcode>4152</postalcode> 
+        </attrs>
+
+
+Also you can use Bazaraki’s web version to see category’s fields, just try to post an ad on the website and see which attrs are showing in field list. 
+
+
+  
+
+
+
+Ad’s Price 
+price (float, required) - Price in euro
+
+
+<price>900.00</price>
+
+
+Ad’s Title
+<title></title> text and digits only,  70 chars
+Title can’t include prohibited words, the list of prohibited words you can find here: https://www.bazaraki.com/business-xml-guide/
+Please, try to make the title clean and useful. For example: Replace double words like “Nicosia Nicosia” =>”Nicosia”. Replace spaces between commas: ” ,  , “. Don’t put the price into title. 
+Good title: “Yermasoyia green area 3 bedrooms plus playroom area with pool detached” 
+Bad title: “House”
+Bad title: “341 E House, , near the sea - to rent“
+
+
+Ad’s description
+<description></description>  - 10000 chars, ads description, special chars needs to be replaced into HTML special chars: 
+' is replaced with &apos;
+" is replaced with &quot;
+& is replaced with &amp;
+< is replaced with &lt;
+> is replaced with &gt;
+ 
+Don’t use <![CDATA[  for description. Also we don’t render HTML in this tag.
+
+
+ Several values in an attribute
+If the user can select several values in an attribute then the tag can include several values separated by comma. For example:
+
+
+<Feature slug2>Key 2,Key 3</Feature slug2>
+
+
+<must-haves>1,2</must-haves>
+Optional tags
+ 
+<last_update>yyyy-mm-dd h:m:s</last_update>  - the date time of last update of the ad. The uploader of the XML file will watch on this field to make a decision to update this ad or not (upload photos, update the fields) if last_update date is not changed from last upload when uploader will not update the ad.
+
+
+Coordinates of object in ad
+If that tag was filled a map will be show on the ad’s page
+<geometry>
+<latitude></latitude>
+<longitude></longitude>
+</geometry>
+
+
+    latitude (float)
+    longitude (float)
+
+
+Note: if you don't want to use the map anymore, please use the below command:
+
+
+<geometry></geometry> or <geometry/>
+
+
+Example: 
+  
+
+
+
+
+
+
+
+<phone_hide></phone_hide>   (Bool) - Will Hide phone number from the ad (0 - visible/ 1 - hidden)
+<whatsapp></whatsapp> - you can add WhatsApp phone number to activate Whatsapp button in the ad 
+
+
+<negotiable_price></negotiable_price> (Bool) - Negotiable price label hide or show (0 / 1)
+
+
+<exchange> </exchange> (Bool) - Swap label hide or show (0 / 1)
+
+
+
+
+<chosen_phone></chosen_phone>
+You may use that field for an additional phone number for ads. Before using a new phone  you need to add it on the settings page ( https://www.bazaraki.com/profile/settings/ )
+
+
+
+
+
+
+<disallow_chat>1</disallow_chat> - disallow chat for the advert 0 - enable
+1- disable
+
+
+Delivery option
+
+
+<delivery>1</delivery> - for items which has delivery option (1 - yes, 0 - no) but if you set 1 in the past and delete this tag in future the ad will still have delivery option on bazaraki it is required to put <delivery>0</delivery> for ads when you switched off this option.           
+
+Link to the item on your website
+
+For some categories(except: real estate, cars, services, job) it is available to post the link on the item on your website. If the field is not empty the link will be shown on the ad’s page as “Buy it” button with the link to your website’s page of the item.
+
+In this field it is required to use CDATA format
+For example:
+
+
+<item_link><![CDATA[https://bazaraki.com/]]></item_link> 
+
+
+New/used
+
+
+<condition>1</condition>     for option used
+or
+<condition>2</condition>     for option new
+
+
+Youtube link 
+To add the youtube video to the ad 
+<video_link>https://www.youtube.com/watch?v=xxxxxxxxxx</video_link> 
+
+
+Video file upload
+<video_upload_by_URL></video_upload_by_URL>
+For the categories where video upload is allowed you can use the link to the video file (.mp4 .avi .mpg .mov etc) NOT the link to the page with video or youtube. For youtube please use <video_link>

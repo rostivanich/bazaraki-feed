@@ -1,0 +1,2931 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<root url="/feed/portfolio" version="2.3">
+  <meta count="4">
+    <cache_life>10</cache_life>
+    <generation_date>2026-07-31 22:20:56</generation_date>
+    <fetch_date>2026-07-31 22:20:56</fetch_date>
+    <age></age>
+  </meta>
+  <properties count="36">
+    <property id="property-18">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Polis</city>
+      <suburb>Latsi</suburb>
+      <coordinates>35.045069, 32.360797, 15</coordinates>
+      <latitude>35.045069</latitude>
+      <longitude>32.360797</longitude>
+      <propertyname>Amorosa Villas #18</propertyname>
+      <developmentRef>development-15</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2024-05-14 15:10:13</propertyUpdated>
+      <priceUpdated>2024-05-14 15:13:02</priceUpdated>
+      <propertyref>PA-15-18</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon></bathroomsCommon>
+      <bathroomsEnSuite>3</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>4</bathrooms>
+      <price>1,700,000</price>
+      <storage_room>None</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>2</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>642.00</plotArea>
+        <buildingArea>172.95</buildingArea>
+        <totalCoveredArea>185.30</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>99.50</balconyUncoveredArea>
+        <BalconyCoveredArea>12.35</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>116.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="floor-plan">
+          <mediaitem id="media-855">
+            <mediaFriendlyName>Amorosa Villa 18 Ground Level Floor Plan</mediaFriendlyName>
+            <link type="floorplan-link">http://media.pafilia.cn/pages/inc/inc_floorPlanObject.php?propertyID=18</link>
+          </mediaitem>
+          <mediaitem id="media-856">
+            <mediaFriendlyName>Amorosa Villa 18 First Level Floor Plan</mediaFriendlyName>
+            <link type="floorplan-link">http://media.pafilia.cn/pages/inc/inc_floorPlanObject.php?propertyID=18</link>
+          </mediaitem>
+          <mediaitem id="media-857">
+            <mediaFriendlyName>Amorosa Villa 18 Lower Level Floor Plan</mediaFriendlyName>
+            <link type="floorplan-link">http://media.pafilia.cn/pages/inc/inc_floorPlanObject.php?propertyID=18</link>
+          </mediaitem>
+          <mediaitem id="media-858">
+            <mediaFriendlyName>Amorosa Villa 18 Roof Level Floor Plan</mediaFriendlyName>
+            <link type="floorplan-link">http://media.pafilia.cn/pages/inc/inc_floorPlanObject.php?propertyID=18</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-15554">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas #18</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-763">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Kato Pafos</suburb>
+      <coordinates>34.7672, 32.4319, 18</coordinates>
+      <latitude>34.7672</latitude>
+      <longitude>32.4319</longitude>
+      <propertyname>Pafilia Gardens Block 8 Floor 2 #11</propertyname>
+      <developmentRef>development-64</developmentRef>
+      <propertyType>Townhouse</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2024-03-21 12:19:13</propertyUpdated>
+      <priceUpdated>2024-03-14 16:47:25</priceUpdated>
+      <propertyref>PA-64-763</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>425,000</price>
+      <storage_room>None</storage_room>
+      <utility_room>None</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>Yes</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North East</orientation>
+      <kitchenType>Separate</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>125.05</buildingArea>
+        <totalCoveredArea>145.22</totalCoveredArea>
+        <communalArea>14.17</communalArea>
+        <balconyUncoveredArea>42.00</balconyUncoveredArea>
+        <BalconyCoveredArea>6.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>48.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-268">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens Block 8 Floor 2 #11</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-1998">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Kato Pafos</suburb>
+      <coordinates>34.7672, 32.4319, 18</coordinates>
+      <latitude>34.7672</latitude>
+      <longitude>32.4319</longitude>
+      <propertyname>Pafilia Gardens Block 4 Floor 2 #12</propertyname>
+      <developmentRef>development-64</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2020-10-29 18:04:11</propertyUpdated>
+      <priceUpdated>2023-09-12 15:01:04</priceUpdated>
+      <propertyref>PA-64-1998</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>300,000</price>
+      <storage_room>None</storage_room>
+      <utility_room>None</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>Yes</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>82.00</buildingArea>
+        <totalCoveredArea>92.70</totalCoveredArea>
+        <communalArea>10.70</communalArea>
+        <balconyUncoveredArea>13.00</balconyUncoveredArea>
+        <BalconyCoveredArea>0.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>13.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-268">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens Block 4 Floor 2 #12</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-2047">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Yermasoyia</suburb>
+      <coordinates>34.738198, 33.081634, 18</coordinates>
+      <latitude>34.738198</latitude>
+      <longitude>33.081634</longitude>
+      <propertyname>Lana Villa #V4</propertyname>
+      <developmentRef>development-105</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2025-03-05 12:43:47</propertyUpdated>
+      <priceUpdated>2026-07-01 10:51:00</priceUpdated>
+      <propertyref>PA-105-2047</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>1,070,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>2</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>380.00</plotArea>
+        <buildingArea>136.00</buildingArea>
+        <totalCoveredArea>159.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>22.00</balconyUncoveredArea>
+        <BalconyCoveredArea>23.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-411">
+            <mediaFriendlyName>Photo Album Image Lana Villa #V4</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-2073">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Polis</city>
+      <suburb>Prodromi</suburb>
+      <coordinates>35.02572773022013, 32.41232275581868, 0</coordinates>
+      <latitude>35.02572773022013</latitude>
+      <longitude>32.41232275581868</longitude>
+      <propertyname>Prodromi Gardens Block D #8</propertyname>
+      <developmentRef>development-106</developmentRef>
+      <propertyType>Townhouse</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2024-02-02 10:59:31</propertyUpdated>
+      <priceUpdated>2026-06-24 15:44:03</priceUpdated>
+      <propertyref>PA-106-2073</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon></bathroomsCommon>
+      <bathroomsEnSuite>2</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>200,000</price>
+      <storage_room>No</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>2</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>86.70</buildingArea>
+        <totalCoveredArea>89.50</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>14.30</balconyUncoveredArea>
+        <BalconyCoveredArea>2.80</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="floor-plan">
+          <mediaitem id="media-9052">
+            <mediaFriendlyName>Prodromi Gardens Block D Ground Level Floor Plan</mediaFriendlyName>
+            <link type="floorplan-link">http://media.pafilia.cn/pages/inc/inc_floorPlanObject.php?propertyID=2073</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-15528">
+            <mediaFriendlyName>Photo Album JPG File Prodromi Gardens Block D #8</mediaFriendlyName>
+            <path>1311926053_prodromi01.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-2056">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Polis</city>
+      <suburb>Prodromi</suburb>
+      <coordinates>35.02572773022013, 32.41232275581868, 0</coordinates>
+      <latitude>35.02572773022013</latitude>
+      <longitude>32.41232275581868</longitude>
+      <propertyname>Prodromi Gardens Block A #5</propertyname>
+      <developmentRef>development-106</developmentRef>
+      <propertyType>Townhouse</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2023-05-19 13:20:13</propertyUpdated>
+      <priceUpdated>2026-05-12 11:42:30</priceUpdated>
+      <propertyref>PA-106-2056</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>260,000</price>
+      <storage_room>No</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>108.85</buildingArea>
+        <totalCoveredArea>116.55</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>7.40</balconyUncoveredArea>
+        <BalconyCoveredArea>7.70</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15528">
+            <mediaFriendlyName>Photo Album JPG File Prodromi Gardens Block A #5</mediaFriendlyName>
+            <path>1311926053_prodromi01.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-2739">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tala</suburb>
+      <coordinates>34.8335, 32.4305, 18</coordinates>
+      <latitude>34.8335</latitude>
+      <longitude>32.4305</longitude>
+      <propertyname>Domus Block C #103</propertyname>
+      <developmentRef>development-122</developmentRef>
+      <propertyType>Townhouse</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2026-04-28 12:25:45</propertyUpdated>
+      <priceUpdated>2024-07-09 15:08:57</priceUpdated>
+      <propertyref>PA-122-2739</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite></bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>2</bathrooms>
+      <price>390,000</price>
+      <storage_room>None</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South</orientation>
+      <kitchenType>Partially Separated</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>98.00</buildingArea>
+        <totalCoveredArea>123.00</totalCoveredArea>
+        <communalArea>12.00</communalArea>
+        <balconyUncoveredArea>13.00</balconyUncoveredArea>
+        <BalconyCoveredArea>13.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-439">
+            <mediaFriendlyName>Photo Album Image Domus Block C #103</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-2762">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Polis</city>
+      <suburb>Argaka</suburb>
+      <coordinates>35.0885, 32.4948, 17</coordinates>
+      <latitude>35.0885</latitude>
+      <longitude>32.4948</longitude>
+      <propertyname>Beachside Villas #V1 (TYPE D)</propertyname>
+      <developmentRef>development-123</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2009-04-02 09:45:48</propertyCreated>
+      <propertyUpdated>2025-03-05 12:43:59</propertyUpdated>
+      <priceUpdated>2022-07-28 10:34:41</priceUpdated>
+      <propertyref>PA-123-2762</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>805,200</price>
+      <storage_room></storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>3</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>508.00</plotArea>
+        <buildingArea>149.00</buildingArea>
+        <totalCoveredArea>187.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>12.00</balconyUncoveredArea>
+        <BalconyCoveredArea>38.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-16801">
+            <mediaFriendlyName>Photo Album JPG File Beachside Villas #V1 (TYPE D)</mediaFriendlyName>
+            <path>1320417421_Pine-Seaview-villa.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417421_Pine-Seaview-villa.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417421_Pine-Seaview-villa.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417421_Pine-Seaview-villa.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-6521">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Peyia</suburb>
+      <coordinates>34.88663427491957, 32.35896045052284, 0</coordinates>
+      <latitude>34.88663427491957</latitude>
+      <longitude>32.35896045052284</longitude>
+      <propertyname>Coral Vista #14 (TYPE A)</propertyname>
+      <developmentRef>development-232</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2012-09-28 12:58:08</propertyCreated>
+      <propertyUpdated>2026-05-05 11:40:11</propertyUpdated>
+      <priceUpdated>2026-05-19 12:37:44</priceUpdated>
+      <propertyref>PA-232-6521</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>600,000</price>
+      <storage_room>NULL</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>2</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>300.00</plotArea>
+        <buildingArea>117.00</buildingArea>
+        <totalCoveredArea>133.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>42.00</balconyUncoveredArea>
+        <BalconyCoveredArea>16.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-18270">
+            <mediaFriendlyName>Photo Album JPG File Coral Vista #14 (TYPE A)</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-6509">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Peyia</suburb>
+      <coordinates>34.88663427491957, 32.35896045052284, 0</coordinates>
+      <latitude>34.88663427491957</latitude>
+      <longitude>32.35896045052284</longitude>
+      <propertyname>Coral Vista #2 (TYPE B)</propertyname>
+      <developmentRef>development-232</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2012-09-28 07:45:55</propertyCreated>
+      <propertyUpdated>2026-05-19 12:39:10</propertyUpdated>
+      <priceUpdated>2026-05-19 12:37:12</priceUpdated>
+      <propertyref>PA-232-6509</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>745,000</price>
+      <storage_room>No</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>2</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>380.00</plotArea>
+        <buildingArea>149.00</buildingArea>
+        <totalCoveredArea>149.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>78.00</balconyUncoveredArea>
+        <BalconyCoveredArea>0.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-18270">
+            <mediaFriendlyName>Photo Album JPG File Coral Vista #2 (TYPE B)</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+    </property>
+    <property id="property-8359">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Konia</suburb>
+      <coordinates></coordinates>
+      <propertyname>Konia Green #V26 (TYPE A)</propertyname>
+      <developmentRef>development-358</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2023-02-20 16:06:29</propertyCreated>
+      <propertyUpdated>2026-01-14 12:30:55</propertyUpdated>
+      <priceUpdated>2026-05-28 09:59:26</priceUpdated>
+      <propertyref>PA-358-8359</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>725,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>15</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>295.00</plotArea>
+        <buildingArea>142.00</buildingArea>
+        <totalCoveredArea>158.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>27.00</balconyUncoveredArea>
+        <BalconyCoveredArea>16.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+    </property>
+    <property id="property-8411">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Pafos</suburb>
+      <coordinates></coordinates>
+      <propertyname>Pafilia Plaza Block A Floor 1 #A101</propertyname>
+      <developmentRef>development-361</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2023-05-22 11:22:30</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2026-06-11 11:58:24</priceUpdated>
+      <propertyref>PA-361-8411</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>565,000</price>
+      <storage_room>no</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>10</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>85.00</buildingArea>
+        <totalCoveredArea>129.00</totalCoveredArea>
+        <communalArea>22.00</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>22.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+    </property>
+    <property id="property-8441">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Pafos</suburb>
+      <coordinates></coordinates>
+      <propertyname>Pafilia Plaza Block A Floor 5 #A501</propertyname>
+      <developmentRef>development-361</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2023-05-22 12:36:57</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2026-06-11 11:59:14</priceUpdated>
+      <propertyref>PA-361-8441</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>2</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>3</bathrooms>
+      <price>1,090,000</price>
+      <storage_room>no</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>2</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>131.00</buildingArea>
+        <totalCoveredArea>195.00</totalCoveredArea>
+        <communalArea>33.00</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>31.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+    </property>
+    <property id="property-8539">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Konia</suburb>
+      <coordinates></coordinates>
+      <propertyname>Konia Residences #Plot 7 ( Type B )</propertyname>
+      <developmentRef>development-364</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2024-05-23 15:48:58</propertyCreated>
+      <propertyUpdated>2025-11-05 09:03:34</propertyUpdated>
+      <priceUpdated>2026-05-29 10:36:03</priceUpdated>
+      <propertyref>PA-364-8539</propertyref>
+      <bedrooms>4</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>1,445,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>740.00</plotArea>
+        <buildingArea>228.00</buildingArea>
+        <totalCoveredArea>277.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>78.00</balconyUncoveredArea>
+        <BalconyCoveredArea>49.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+    </property>
+    <property id="property-8750">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Pafos</suburb>
+      <coordinates></coordinates>
+      <propertyname>Elysia Blu Phase 1B Block D2 Floor 1 #D2-102</propertyname>
+      <developmentRef>development-365</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2025-08-26 11:44:43</propertyCreated>
+      <propertyUpdated>2026-01-21 16:16:27</propertyUpdated>
+      <priceUpdated>2026-01-21 15:03:04</priceUpdated>
+      <propertyref>PA-365-8750</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>511,000</price>
+      <storage_room></storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>24</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>82.00</buildingArea>
+        <totalCoveredArea>115.00</totalCoveredArea>
+        <communalArea>19.00</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>14.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+    </property>
+    <property id="property-8652">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Pafos</suburb>
+      <coordinates></coordinates>
+      <propertyname>Elysia Blu Phase 1A Block A Floor 3 #A301</propertyname>
+      <developmentRef>development-365</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2025-02-28 12:08:18</propertyCreated>
+      <propertyUpdated>2025-09-23 09:50:40</propertyUpdated>
+      <priceUpdated>2025-03-04 09:08:56</priceUpdated>
+      <propertyref>PA-365-8652</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>865,000</price>
+      <storage_room>NO</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>7</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>140.00</buildingArea>
+        <totalCoveredArea>186.00</totalCoveredArea>
+        <communalArea>19.00</communalArea>
+        <balconyUncoveredArea>30.00</balconyUncoveredArea>
+        <BalconyCoveredArea>27.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+    </property>
+    <property id="property-8794">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Konia</suburb>
+      <coordinates></coordinates>
+      <propertyname>Konia Townhouses #M2</propertyname>
+      <developmentRef>development-367</developmentRef>
+      <propertyType>Townhouse</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2026-04-07 16:29:03</propertyCreated>
+      <propertyUpdated>2026-05-19 10:50:30</propertyUpdated>
+      <priceUpdated>2026-05-07 10:08:25</priceUpdated>
+      <propertyref>PA-367-8794</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>465,000</price>
+      <storage_room></storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>2</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>101.00</buildingArea>
+        <totalCoveredArea>110.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>14.00</balconyUncoveredArea>
+        <BalconyCoveredArea>9.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+    </property>
+    <property id="property-8574">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Lofos #Villa 12 (Type C)</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Villa</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2024-11-06 11:39:08</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2026-06-08 10:11:31</priceUpdated>
+      <propertyref>PA-126-8574</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>1,215,000</price>
+      <storage_room>yes</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>10</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>363.00</plotArea>
+        <buildingArea>144.00</buildingArea>
+        <totalCoveredArea>161.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>17.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Lofos #Villa 12 (Type C)</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-8616">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Lofos Block 7 #103</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2024-11-06 14:39:56</propertyCreated>
+      <propertyUpdated>2026-04-06 11:15:45</propertyUpdated>
+      <priceUpdated>2026-06-08 10:19:13</priceUpdated>
+      <propertyref>PA-126-8616</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>720,000</price>
+      <storage_room></storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>5</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>92.00</buildingArea>
+        <totalCoveredArea>110.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>18.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Lofos Block 7 #103</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-7361">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Qualify for 19% VAT #P1-396</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Land/Plot</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2017-04-19 16:32:37</propertyCreated>
+      <propertyUpdated>2026-06-18 18:30:36</propertyUpdated>
+      <priceUpdated>2026-06-16 11:42:05</priceUpdated>
+      <propertyref>PA-126-7361</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>3</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>5</bathrooms>
+      <price>2,700,000</price>
+      <storage_room></storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>1085.00</plotArea>
+        <buildingArea>250.00</buildingArea>
+        <totalCoveredArea>300.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>40.00</balconyUncoveredArea>
+        <BalconyCoveredArea>50.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Qualify for 19% VAT #P1-396</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-8618">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Lofos Block 7 Floor 1 #202</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Duplex</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2024-11-06 14:41:53</propertyCreated>
+      <propertyUpdated>2026-04-06 11:16:35</propertyUpdated>
+      <priceUpdated>2026-06-08 10:19:34</priceUpdated>
+      <propertyref>PA-126-8618</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon></bathroomsCommon>
+      <bathroomsEnSuite>2</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>850,000</price>
+      <storage_room></storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>3</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>121.00</buildingArea>
+        <totalCoveredArea>128.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>7.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Lofos Block 7 Floor 1 #202</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-7385">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Qualify for 5% VAT #P1-424</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Minthis Residence</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2017-04-19 16:50:22</propertyCreated>
+      <propertyUpdated>2026-06-10 09:32:26</propertyUpdated>
+      <priceUpdated>2026-06-16 10:50:03</priceUpdated>
+      <propertyref>PA-126-7385</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>1,420,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>55</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>690.00</plotArea>
+        <buildingArea>135.00</buildingArea>
+        <totalCoveredArea>155.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>87.00</balconyUncoveredArea>
+        <BalconyCoveredArea>20.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Qualify for 5% VAT #P1-424</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-7346">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Qualify for 19% VAT #P1-381</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Minthis Residence</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2017-04-19 16:00:35</propertyCreated>
+      <propertyUpdated>2026-06-17 10:17:09</propertyUpdated>
+      <priceUpdated>2026-06-16 11:33:44</priceUpdated>
+      <propertyref>PA-126-7346</propertyref>
+      <bedrooms>4</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>2</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>4</bathrooms>
+      <price>2,200,000</price>
+      <storage_room></storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>18</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>1154.00</plotArea>
+        <buildingArea>210.00</buildingArea>
+        <totalCoveredArea>250.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>40.00</balconyUncoveredArea>
+        <BalconyCoveredArea>40.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Qualify for 19% VAT #P1-381</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-7320">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Qualify for 19% VAT #P1-355</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Minthis Residence</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2017-04-19 15:38:50</propertyCreated>
+      <propertyUpdated>2026-06-17 12:01:30</propertyUpdated>
+      <priceUpdated>2026-06-16 11:20:15</priceUpdated>
+      <propertyref>PA-126-7320</propertyref>
+      <bedrooms>5</bedrooms>
+      <bathroomsCommon></bathroomsCommon>
+      <bathroomsEnSuite>6</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>6</bathrooms>
+      <price>2,790,000</price>
+      <storage_room></storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>7</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>1108.00</plotArea>
+        <buildingArea>250.00</buildingArea>
+        <totalCoveredArea>300.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>40.00</balconyUncoveredArea>
+        <BalconyCoveredArea>50.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Qualify for 19% VAT #P1-355</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-7257">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Qualify for 5% VAT #P2-292</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Topos Residence</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2017-04-19 12:14:02</propertyCreated>
+      <propertyUpdated>2026-06-17 10:17:08</propertyUpdated>
+      <priceUpdated>2026-06-16 10:46:36</priceUpdated>
+      <propertyref>PA-126-7257</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon></bathroomsCommon>
+      <bathroomsEnSuite>3</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>4</bathrooms>
+      <price>2,350,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>3</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>1145.00</plotArea>
+        <buildingArea>200.00</buildingArea>
+        <totalCoveredArea>232.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>100.00</balconyUncoveredArea>
+        <BalconyCoveredArea>32.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Qualify for 5% VAT #P2-292</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-7310">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <latitude>34.82332554279817</latitude>
+      <longitude>32.49812758506354</longitude>
+      <propertyname>Minthis Phase Qualify for 19% VAT #P1-345</propertyname>
+      <developmentRef>development-126</developmentRef>
+      <propertyType>Topos Residence</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2017-04-19 15:30:41</propertyCreated>
+      <propertyUpdated>2026-06-17 10:17:08</propertyUpdated>
+      <priceUpdated>2026-06-16 11:19:33</priceUpdated>
+      <propertyref>PA-126-7310</propertyref>
+      <bedrooms>4</bedrooms>
+      <bathroomsCommon></bathroomsCommon>
+      <bathroomsEnSuite>4</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>5</bathrooms>
+      <price>2,850,000</price>
+      <storage_room></storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>Yes</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <pool type="private" count="1"/>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>1538.00</plotArea>
+        <buildingArea>250.00</buildingArea>
+        <totalCoveredArea>300.00</totalCoveredArea>
+        <communalArea>0.00</communalArea>
+        <balconyUncoveredArea>40.00</balconyUncoveredArea>
+        <BalconyCoveredArea>50.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <media type="property-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis Phase Qualify for 19% VAT #P1-345</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <Minthis/>
+    </property>
+    <property id="property-7988">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T1 Floor 3 #T1-300</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-22 11:01:27</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2018-07-12 11:51:33</priceUpdated>
+      <propertyref>PA-320-7988</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>2</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>3</bathrooms>
+      <price>2,210,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>26</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>150.00</buildingArea>
+        <totalCoveredArea>279.50</totalCoveredArea>
+        <communalArea>90.50</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>39.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Riva</TowerName>
+        <number>300</number>
+      </NEO>
+    </property>
+    <property id="property-7989">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T1 Floor 3 #T1-301</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-22 11:02:28</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2018-07-12 11:51:33</priceUpdated>
+      <propertyref>PA-320-7989</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>2</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>3</bathrooms>
+      <price>2,475,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>19</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>147.90</buildingArea>
+        <totalCoveredArea>299.30</totalCoveredArea>
+        <communalArea>98.40</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>53.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Riva</TowerName>
+        <number>301</number>
+      </NEO>
+    </property>
+    <property id="property-8002">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T1 Floor 6 #T1-602</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-22 11:15:00</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2018-07-12 11:51:33</priceUpdated>
+      <propertyref>PA-320-8002</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>2,610,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>17</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>149.40</buildingArea>
+        <totalCoveredArea>307.50</totalCoveredArea>
+        <communalArea>101.10</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>57.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Riva</TowerName>
+        <number>602</number>
+      </NEO>
+    </property>
+    <property id="property-7983">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T1 Floor 1 #T1-103</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-22 10:52:15</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2020-10-05 10:45:21</priceUpdated>
+      <propertyref>PA-320-7983</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>1,695,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>18</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>114.00</buildingArea>
+        <totalCoveredArea>209.90</totalCoveredArea>
+        <communalArea>69.00</communalArea>
+        <balconyUncoveredArea>1.10</balconyUncoveredArea>
+        <BalconyCoveredArea>26.90</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Riva</TowerName>
+        <number>103</number>
+      </NEO>
+    </property>
+    <property id="property-7860">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T2 Floor 1 #T2-100</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-05 08:56:14</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2020-12-03 12:18:18</priceUpdated>
+      <propertyref>PA-320-7860</propertyref>
+      <bedrooms>1</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite></bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>1</bathrooms>
+      <price>1,025,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>23</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>60.00</buildingArea>
+        <totalCoveredArea>117.60</totalCoveredArea>
+        <communalArea>38.70</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>18.90</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Kaia</TowerName>
+        <number>100</number>
+      </NEO>
+    </property>
+    <property id="property-7859">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T2 Floor 1 #T2-101</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-05 08:52:52</propertyCreated>
+      <propertyUpdated>2026-06-05 11:51:40</propertyUpdated>
+      <priceUpdated>2020-06-22 11:43:54</priceUpdated>
+      <propertyref>PA-320-7859</propertyref>
+      <bedrooms>1</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite></bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>1</bathrooms>
+      <price>1,490,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>No</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>22</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>80.00</buildingArea>
+        <totalCoveredArea>170.90</totalCoveredArea>
+        <communalArea>56.20</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>34.70</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Kaia</TowerName>
+        <number>101</number>
+      </NEO>
+    </property>
+    <property id="property-7873">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T2 Floor 4 #T2-402</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-05 09:39:23</propertyCreated>
+      <propertyUpdated>2026-06-05 11:53:13</propertyUpdated>
+      <priceUpdated>2019-03-28 14:24:58</priceUpdated>
+      <propertyref>PA-320-7873</propertyref>
+      <bedrooms>3</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC>1</WC>
+      <bathrooms>3</bathrooms>
+      <price>2,335,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>South West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>21</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>149.40</buildingArea>
+        <totalCoveredArea>282.10</totalCoveredArea>
+        <communalArea>92.80</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>39.90</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Kaia</TowerName>
+        <number>402</number>
+      </NEO>
+    </property>
+    <property id="property-7886">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T2 Floor 7 #T2-703</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2018-06-05 10:12:29</propertyCreated>
+      <propertyUpdated>2026-06-05 11:55:36</propertyUpdated>
+      <priceUpdated>2018-06-25 11:06:27</priceUpdated>
+      <propertyref>PA-320-7886</propertyref>
+      <bedrooms>2</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite>1</bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>2</bathrooms>
+      <price>1,660,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North West</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>22</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>114.00</buildingArea>
+        <totalCoveredArea>222.00</totalCoveredArea>
+        <communalArea>73.00</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>35.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Kaia</TowerName>
+        <number>703</number>
+      </NEO>
+    </property>
+    <property id="property-8280">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T2 Floor 2 #T2-204</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Apartment</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2020-05-29 12:35:55</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2020-06-22 11:45:06</priceUpdated>
+      <propertyref>PA-320-8280</propertyref>
+      <bedrooms>1</bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite></bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>1</bathrooms>
+      <price>1,140,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>None</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>1</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>60.00</buildingArea>
+        <totalCoveredArea>129.60</totalCoveredArea>
+        <communalArea>42.60</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>27.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Kaia</TowerName>
+        <number>204</number>
+      </NEO>
+    </property>
+    <property id="property-8279">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <propertyname>Neo Phase 1 Block T2 Floor 1 #T2-105</propertyname>
+      <developmentRef>development-320</developmentRef>
+      <propertyType>Studio</propertyType>
+      <propertyStatus>Available</propertyStatus>
+      <propertyCreated>2020-05-29 12:31:22</propertyCreated>
+      <propertyUpdated>2025-03-05 12:47:17</propertyUpdated>
+      <priceUpdated>2020-06-22 11:42:44</priceUpdated>
+      <propertyref>PA-320-8279</propertyref>
+      <bedrooms></bedrooms>
+      <bathroomsCommon>1</bathroomsCommon>
+      <bathroomsEnSuite></bathroomsEnSuite>
+      <WC></WC>
+      <bathrooms>1</bathrooms>
+      <price>700,000</price>
+      <storage_room>YES</storage_room>
+      <utility_room>Yes</utility_room>
+      <extra_room>No</extra_room>
+      <gardenArea>No</gardenArea>
+      <landscaping>No</landscaping>
+      <disabledEntrance>No</disabledEntrance>
+      <orientation>North East</orientation>
+      <kitchenType>Open Plan</kitchenType>
+      <available_of_this_type>3</available_of_this_type>
+      <areas unit="sqm">
+        <lowerFloor></lowerFloor>
+        <groundFloor></groundFloor>
+        <plotArea>0.00</plotArea>
+        <buildingArea>47.00</buildingArea>
+        <totalCoveredArea>80.50</totalCoveredArea>
+        <communalArea>26.50</communalArea>
+        <balconyUncoveredArea>0.00</balconyUncoveredArea>
+        <BalconyCoveredArea>7.00</BalconyCoveredArea>
+        <UncoveredBalconyGroundFloor></UncoveredBalconyGroundFloor>
+        <roofGardenArea>0.00</roofGardenArea>
+        <courtyardArea>0.00</courtyardArea>
+        <patioArea>0.00</patioArea>
+        <coveredBalconyLowerFloor></coveredBalconyLowerFloor>
+        <uncoveredBalconyGroundFloorArea></uncoveredBalconyGroundFloorArea>
+        <coveredBalconyLowerFloorArea></coveredBalconyLowerFloorArea>
+        <guestHouseArea></guestHouseArea>
+      </areas>
+      <NEO>
+        <TowerName>Kaia</TowerName>
+        <number>105</number>
+      </NEO>
+    </property>
+  </properties>
+  <developments count="14">
+    <development id="development-15">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Polis</city>
+      <suburb>Latsi</suburb>
+      <coordinates>35.045069, 32.360797, 15</coordinates>
+      <name>Amorosa Villas</name>
+      <description><![CDATA[Perfectly situated resting at the water's edge, Amorosa villas are the pre-eminent seafront homes of Latsi. This premier gated estate promises to surpass all others in terms of location, quality and prestige to become Latsi's ultimate lifestyle address.  This exclusive community of 3 and 4-bedroom villas offers complete privacy and sumptuous comforts for connoisseurs of fine living.  Generous living spaces encompass reception rooms with fireplaces, saunas, gymnasiums and treatment rooms, and are resplendent with the finest features and finishes.
+  
+
+These prestigious villas are set on huge individual plots, affording ample space for private leisure areas.  Lush gardens feature open-air terraces and impressive infinity pools that seemingly cascade into the azure blue waters beyond.  
+
+
+A magnificent backdrop of rolling verdant hills and conservation land invites a sense of unrivalled beauty and tranquillity.  The incomparable countryside and panoramic sea views will simply take your breath away.  
+In a place where golden sun-warmed sands are caressed by the gentle lapping waters of the Mediterranean, Amorosa villas offer you a piece of paradise.]]></description>
+      <features><![CDATA[Marble floors and staircases, VRV heating/cooling system, Luxury high specification, Gated entrance with gate keeper, Large communal landscaped gardens, Underground cabling, Communal satelite system, Private natural stone roads with planted borders, Courtside facilities, Concierge service]]></features>
+      <hasTitleDeed>1</hasTitleDeed>
+      <parking>Residents</parking>
+      <deliveryDate>2008-11-30</deliveryDate>
+      <media type="development-media">
+        <mediagroup type="brochures">
+          <mediaitem id="media-12927" type="brochure">
+            <mediaFriendlyName>Presentation PDF File Amorosa Villas</mediaFriendlyName>
+            <link type="brochure-link">http://media.pafilia.cn/media/15/1286976721_AMOROSA VILLAS sales presentation in English AUGUST 2010.pdf</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-15554">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15557">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929692__40P2820-01_4.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929692__40P2820-01_4.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929692__40P2820-01_4.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929692__40P2820-01_4.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15558">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929706__40P2824-01_5.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929706__40P2824-01_5.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929706__40P2824-01_5.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929706__40P2824-01_5.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15561">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929755__40P9928-01_8.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929755__40P9928-01_8.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929755__40P9928-01_8.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929755__40P9928-01_8.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15562">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929771__40P9932-01 ED _9.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929771__40P9932-01 ED _9.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929771__40P9932-01 ED _9.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929771__40P9932-01 ED _9.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15567">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929857_23 July_1823_14.JPG</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929857_23 July_1823_14.JPG&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929857_23 July_1823_14.JPG&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929857_23 July_1823_14.JPG&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15568">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929875_23 July_1860_15.JPG</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929875_23 July_1860_15.JPG&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929875_23 July_1860_15.JPG&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929875_23 July_1860_15.JPG&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15571">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929930_Amorosa 1_18.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929930_Amorosa 1_18.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929930_Amorosa 1_18.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929930_Amorosa 1_18.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15572">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929949_Amorosa beach[12-05]01_19.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929949_Amorosa beach[12-05]01_19.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929949_Amorosa beach[12-05]01_19.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929949_Amorosa beach[12-05]01_19.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15573">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1311929965_Amorosa Villas 1.jpg.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929965_Amorosa Villas 1.jpg.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929965_Amorosa Villas 1.jpg.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1311929965_Amorosa Villas 1.jpg.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-16799">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1320417141__40P2903-01.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1320417141__40P2903-01.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1320417141__40P2903-01.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1320417141__40P2903-01.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-16800">
+            <mediaFriendlyName>Photo Album JPG File Amorosa Villas</mediaFriendlyName>
+            <path>1320417162__42O4500-01.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1320417162__42O4500-01.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1320417162__42O4500-01.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=15&amp;img=1320417162__42O4500-01.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="site-plan">
+          <mediaitem id="media-854">
+            <mediaFriendlyName>Site Plan Amorosa Villas</mediaFriendlyName>
+            <link type="sitePlan-link">http://media.pafilia.cn/pages/inc/inc_mediaoverlay.php?targetURL=siteplan&amp;devID=15&amp;mediaFileName=media/15/9/15/854</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="video">
+          <mediaitem id="media-9250">
+            <mediaFriendlyName>Video Amorosa Villas</mediaFriendlyName>
+            <link type="video-file-link">http://media.pafilia.cn/media/15/5/1.flv</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="virtual-tour">
+          <mediaitem id="media-15400">
+            <mediaFriendlyName>Virtual Tour Amorosa Villas</mediaFriendlyName>
+            <link type="virtual-tour-link">http://media.pafilia.cn/pages/inc/inc_mediaoverlay.php?targetURL=1&amp;devID=15&amp;tourID=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="55.00" locationid="27"/>
+        <location name="Amenities" distance="4.00" locationid="28"/>
+        <location name="Beach-Sea" distance="0.00" locationid="29"/>
+        <location name="Golf Course" distance="36.00" locationid="30"/>
+        <location name="Marina" distance="4.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-64">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Kato Pafos</suburb>
+      <coordinates>34.7672, 32.4319, 18</coordinates>
+      <name>Pafilia Gardens</name>
+      <description><![CDATA[Superbly situated in a rarely available location in the heart of Pafos, Pafilia Gardens proudly ranks as one of Pafos' finest residences.   These prestigious homes stand majestically at the foot of the meteora, a unique beauty spot that takes its name from the areas natural rock formations.  Pafilia Gardens' enjoys an elevated position with some stunning views across the town below, stretching towards the coast.  
+
+Pafilia Gardens comprises forty-nine smart studio, 1, 2 and 3-bedroom apartments and forty-three chic 2 and 3-bedroom modern houses.  Homes are oriented around a large residents' pools, with secluded poolside relaxation areas, sunbeds and umbrellas.  A charming wooden footbridge crosses the main pool, inviting residents to take a leisurely stroll.  
+
+Pafilia Gardens combines innovative architecture with the highest quality of materials and finishes.  Rich design elements echo throughout the development, with curved balconies and a central gazebo reflecting the ornamental domed roofs.  The central roundabout features a beautiful circular fountain, surrounded by manicured lawns, creating a grand first impression at the entrance to the gated development. Exterior details such as natural stonework, gently pitched roofs, built-in flowerbeds and decorative chimneys lend an individuality of character and compliment the stylish appearance of these elite properties.  
+
+Arched floor-to-ceiling windows allow streams of natural light to flood the well-proportioned interiors.  Large private outdoor spaces offer residents their very own piece of paradise, ideal for outdoor entertaining or simply relaxing in the sun. These exclusive homes additionally enjoy private parking amidst pristine tree-lined grounds.
+
+Pafos town, with its numerous amenities and services is just a short walk from Pafilia Gardens.  The sandy beaches and picturesque harbour of Kato Pafos is also just a short walk away.  Pafilia Gardens is the ultimate lifestyle choice for those seeking unrivalled contemporary living in a tranquil Mediterranean haven in the heart of Pafos.]]></description>
+      <features><![CDATA[Development with unique architectural design, Large communal swimming pool, Central fountain with cascading waters, Centrally located in the heart of Pafos, Extremely spacious properties , Large verandas some with gazebo, Houses enjoy open-plan living, Some properties have roof terrace, Some properties have panoramic seaviews, Cupola and footbridge cross the main pool]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Handicapped</parking>
+      <deliveryDate>2008-03-31</deliveryDate>
+      <pool type="communal" count="1"/>
+      <media type="development-media">
+        <mediagroup type="brochures">
+          <mediaitem id="media-10045" type="brochure">
+            <mediaFriendlyName>Pafilia Gardens Presentation Pafilia Gardens</mediaFriendlyName>
+            <link type="brochure-link">http://media.pafilia.cn/media/64/1306141531_PAFILIA GARDENS ENGLISH 2011.pdf</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-268">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-269">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>10.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=10.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=10.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=10.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-270">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>11.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=11.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=11.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=11.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-277">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>3.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=3.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=3.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=3.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-278">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>4.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=4.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=4.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=4.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-279">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>5.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=5.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=5.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=5.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-281">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>7.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=7.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=7.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=7.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-282">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>8.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=8.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=8.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=8.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-283">
+            <mediaFriendlyName>Photo Album Image Pafilia Gardens</mediaFriendlyName>
+            <path>9.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=9.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=9.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=64&amp;img=9.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="site-plan">
+          <mediaitem id="media-1074">
+            <mediaFriendlyName>Site Plan Pafilia Gardens</mediaFriendlyName>
+            <link type="sitePlan-link">http://media.pafilia.cn/pages/inc/inc_mediaoverlay.php?targetURL=siteplan&amp;devID=15&amp;mediaFileName=media/64/9/64/1074</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="video">
+          <mediaitem id="media-9259">
+            <mediaFriendlyName>Video Pafilia Gardens</mediaFriendlyName>
+            <link type="video-file-link">http://media.pafilia.cn/media/64/5/1.flv</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="19.00" locationid="27"/>
+        <location name="Amenities" distance="2.00" locationid="28"/>
+        <location name="Beach-Sea" distance="2.00" locationid="29"/>
+        <location name="Golf Course" distance="13.00" locationid="30"/>
+        <location name="Marina" distance="3.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-105">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Yermasoyia</suburb>
+      <coordinates>34.738198, 33.081634, 18</coordinates>
+      <name>Lana Villa</name>
+      <description><![CDATA[Just outside the centre of Limassol, Yermasoyia villas are a world away from the town's hustle and bustle.  This choice development is nestled in the slopes of a lush valley, and the modern villas here boast private gardens with pools.  These 3-bedroom homes are situated in a cul-de-sac, offering seclusion.
+
+The residences are a modern reinterpretation of the classical Mediterranean villa.  In keeping with the local environment, many natural elements were incorporated into the design. This exquisite development offers unparalleled views of the Cypriot countryside and of the rugged mountain scenery.
+
+Springtime here revives the senses.  The air is filled with the scent of citrus blossom and indigenous wild flowers.
+
+The second largest town in Cyprus, Limassol is a popular year-round tourist destination. The town plays host to a plethora of annual events with the carnival festivities being one of the most popular.  Limassol is renowned for its cosmopolitan lifestyle, its vibrant nightlife and its up-market shopping.  The restaurant scene is as diverse and colourful as the city itself.  Some of the oldest and most renowned wineries are still in existence and still produce some of the best local wines. 
+
+Limassol boasts an excellent infrastructure and is a bustling business centre both for the local and international markets.   It is also a favoured destination for many offshore and shipping companies. Yermasoyia luxury villas are built to the highest standards and offer value for money in a pristine environment.]]></description>
+      <features><![CDATA[Double-glazing, Shutters on bedroom windows, Built-in kitchen units with cherry veneer, Granite worktops & splashbacks, Concealed kitchen lighting, Provision for dishwasher, Provision for washing machine, Steps paved with natural stone, Private swimming pool, Private gardens & driveways]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Handicapped</parking>
+      <media type="development-media">
+        <mediagroup type="photos">
+          <mediaitem id="media-411">
+            <mediaFriendlyName>Photo Album Image Lana Villa</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-646">
+            <mediaFriendlyName>Photo Album Image Lana Villa</mediaFriendlyName>
+            <path>2.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=2.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=2.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=2.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-648">
+            <mediaFriendlyName>Photo Album Image Lana Villa</mediaFriendlyName>
+            <path>6.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=6.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=6.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=6.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-675">
+            <mediaFriendlyName>Photo Album Image Lana Villa</mediaFriendlyName>
+            <path>4.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=4.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=4.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=4.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-676">
+            <mediaFriendlyName>Photo Album Image Lana Villa</mediaFriendlyName>
+            <path>3.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=3.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=3.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=3.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-677">
+            <mediaFriendlyName>Photo Album Image Lana Villa</mediaFriendlyName>
+            <path>5.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=5.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=5.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=105&amp;img=5.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="49.00" locationid="27"/>
+        <location name="Amenities" distance="7.00" locationid="28"/>
+        <location name="Beach-Sea" distance="3.00" locationid="29"/>
+        <location name="Golf Course" distance="40.00" locationid="30"/>
+        <location name="Marina" distance="4.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-106">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Polis</city>
+      <suburb>Prodromi</suburb>
+      <coordinates>35.02572773022013, 32.41232275581868, 0</coordinates>
+      <name>Prodromi Gardens</name>
+      <description><![CDATA[Prodromi Gardens is set in a tranquil and unspoilt area enjoying stunning views across Polis town, stretching down towards the coast.
+
+These 2 and 3 bedroom countryside homes are oriented around 2 large outdoor residentsâ€™ pools adjoining a paved poolside patio and large green area.
+
+Natural elements such as wood, stone and terracotta have been incorporated into the development.  Design details to the exterior of these properties add a modern touch.  
+
+These homes feature light and spacious open-plan living areas, kitchens with breakfast bars, en-suite bathrooms as well as large verandas with pergolas and private gardens.
+
+Prodromi village enjoys views across the Akamas Peninsular; one of the last remaining National Parks in the Mediterranean, perfect for exploring by jeep, mountain bike or on foot.  Enjoy Mediterranean living at its best in these beautiful Prodromi Gardens homes.
+]]></description>
+      <features><![CDATA[Double glazing, Granite kitchen worktops, Marble internal staircase, Laminate parquet flooring in bedrooms, Water pressure system, Solar panels, Provisions for heating - cooling systems, Large residents' pools, Landscaped grounds, Private allocated parking]]></features>
+      <hasTitleDeed>1</hasTitleDeed>
+      <parking>Handicapped</parking>
+      <pool type="communal" count="1"/>
+      <media type="development-media">
+        <mediagroup type="brochures">
+          <mediaitem id="media-12975" type="brochure">
+            <mediaFriendlyName>Brochure PDF File Prodromi Gardens</mediaFriendlyName>
+            <link type="brochure-link">http://media.pafilia.cn/media/106/ProdromiGardensEN_106.pdf</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-15528">
+            <mediaFriendlyName>Photo Album JPG File Prodromi Gardens</mediaFriendlyName>
+            <path>1311926053_prodromi01.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926053_prodromi01.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15530">
+            <mediaFriendlyName>Photo Album JPG File Prodromi Gardens</mediaFriendlyName>
+            <path>1311926085_prodromi(2).jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926085_prodromi(2).jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926085_prodromi(2).jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926085_prodromi(2).jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15531">
+            <mediaFriendlyName>Photo Album JPG File Prodromi Gardens</mediaFriendlyName>
+            <path>1311926100_prodromi(3).jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926100_prodromi(3).jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926100_prodromi(3).jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926100_prodromi(3).jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15532">
+            <mediaFriendlyName>Photo Album JPG File Prodromi Gardens</mediaFriendlyName>
+            <path>1311926117_prodromi(5).jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926117_prodromi(5).jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926117_prodromi(5).jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926117_prodromi(5).jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15533">
+            <mediaFriendlyName>Photo Album JPG File Prodromi Gardens</mediaFriendlyName>
+            <path>1311926145_prodromi(6).jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926145_prodromi(6).jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926145_prodromi(6).jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=106&amp;img=1311926145_prodromi(6).jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="site-plan">
+          <mediaitem id="media-1213">
+            <mediaFriendlyName>Site Plan Prodromi Gardens</mediaFriendlyName>
+            <link type="sitePlan-link">http://media.pafilia.cn/pages/inc/inc_mediaoverlay.php?targetURL=siteplan&amp;devID=15&amp;mediaFileName=media/106/9/106/1213</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="virtual-tour">
+          <mediaitem id="media-18106">
+            <mediaFriendlyName>Virtual Tour Prodromi Gardens</mediaFriendlyName>
+            <link type="virtual-tour-link">http://media.pafilia.cn/pages/inc/inc_mediaoverlay.php?targetURL=1&amp;devID=106&amp;tourID=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="50.00" locationid="27"/>
+        <location name="Amenities" distance="3.00" locationid="28"/>
+        <location name="Beach-Sea" distance="2.00" locationid="29"/>
+        <location name="Golf Course" distance="31.00" locationid="30"/>
+        <location name="Marina" distance="3.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-122">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tala</suburb>
+      <coordinates>34.8335, 32.4305, 18</coordinates>
+      <name>Domus</name>
+      <description><![CDATA[Domus is located in an elevated position within minutes walking distance of the picturesque hillside village of Tala. From here you can truly savour some breathtaking mountain and Mediterranean Sea views. The large residents’ swimming pool and terrace overlooks landscaped gardens and offers a fabulous Mediterranean ambience, ideal for relaxation. The architectural domed roof features lend Mediterranean style and character to these contemporary homes. Tala village is a short walk away and offers a selection of cafes, restaurants, supermarkets and a bank while the wealth of facilities in Pafos city are a 10-minute drive. It’s is also a five minute drive to the nearby sandy beaches of Coral Bay where the shallow waters are ideal for swimming and a variety of water sport activities.]]></description>
+      <features><![CDATA[En-suite bathrooms, Granite kitchen work surfaces, Italian design kitchens, Marble internal staircases, Double glazing, Water pressure system, Solar heating for water, Provisions for air conditioning, Large residents' pool, Set in beautifully landscaped grounds]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Residents,guest,handicapped</parking>
+      <deliveryDate>2019-03-31</deliveryDate>
+      <pool type="communal" count="1"/>
+      <media type="development-media">
+        <mediagroup type="brochures">
+          <mediaitem id="media-21877" type="brochure">
+            <mediaFriendlyName>Domus Presentation Domus</mediaFriendlyName>
+            <link type="brochure-link">http://media.pafilia.cn/media/122/Domus_eng.pdf</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-439">
+            <mediaFriendlyName>Photo Album Image Domus</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-440">
+            <mediaFriendlyName>Photo Album Image Domus</mediaFriendlyName>
+            <path>2.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=2.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=2.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=2.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-441">
+            <mediaFriendlyName>Photo Album Image Domus</mediaFriendlyName>
+            <path>3.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=3.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=3.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=3.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-442">
+            <mediaFriendlyName>Photo Album Image Domus</mediaFriendlyName>
+            <path>4.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=4.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=4.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=4.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-21720">
+            <mediaFriendlyName>Photo Album Image Domus</mediaFriendlyName>
+            <path>5.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=5.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=5.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=5.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-21721">
+            <mediaFriendlyName>Photo Album Image Domus</mediaFriendlyName>
+            <path>6.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=6.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=6.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=6.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-21722">
+            <mediaFriendlyName>Photo Album Image Domus</mediaFriendlyName>
+            <path>7.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=7.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=7.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=122&amp;img=7.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="23.00" locationid="27"/>
+        <location name="Amenities" distance="1.00" locationid="28"/>
+        <location name="Beach-Sea" distance="4.00" locationid="29"/>
+        <location name="Golf Course" distance="12.00" locationid="30"/>
+        <location name="Marina" distance="10.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-123">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Polis</city>
+      <suburb>Argaka</suburb>
+      <coordinates>35.0885, 32.4948, 17</coordinates>
+      <name>Beachside Villas</name>
+      <description><![CDATA[Pine Seaview Villas comprises 30 exclusive villas and 6 bungalows set in a privileged position 150m from the sandy beach of Yialia.  These superb 3 and 4 bedroom residences offer views and scenery to suit all preferences; they are surrounded by orchards, with a verdant backdrop of evergreen pine forests and feature magnificent views to the nearby sea.  
+
+Ground floors boast spacious open plan living with feature fireplaces and many villas also include a guest bedroom suite on this level.  Large verandas overlook the private pools and generous gardens provide the perfect setting for a tranquil outdoor lifestyle.  Set in an area of outstanding natural beauty, the elegant design details to the interior and exterior of these villas blend harmoniously with the surroundings.  
+
+These very appealing properties are close to Polis, a traditional village offering a fully comprehensive range of amenities. Just a few minutes drive will take you to Latsi fishing village with a newly completed modern marina and the tourist attraction of the Baths of Aphrodite.  Enjoy the best of Mediterranean living in these luxuriously crafted homes.
+]]></description>
+      <features><![CDATA[Double-glazing, Feature fireplaces, Granite kitchen worktops and splashbacks, Vanity units, En-suite bathrooms, Shutters in bedrooms, Marble or wood staircases, Utility rooms, Private pool, Large private gardens, Double and single storey villas, Close promimity to the beach, Close to amenities, Rural setting]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Residents</parking>
+      <media type="development-media">
+        <mediagroup type="brochures">
+          <mediaitem id="media-12963" type="brochure">
+            <mediaFriendlyName>Presentation PDF File Beachside Villas</mediaFriendlyName>
+            <link type="brochure-link">http://media.pafilia.cn/media/123/1306490312_PINE SEAVIEW ENGLISH 2011.pdf</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-16801">
+            <mediaFriendlyName>Photo Album JPG File Beachside Villas</mediaFriendlyName>
+            <path>1320417421_Pine-Seaview-villa.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417421_Pine-Seaview-villa.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417421_Pine-Seaview-villa.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417421_Pine-Seaview-villa.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-16802">
+            <mediaFriendlyName>Photo Album JPG File Beachside Villas</mediaFriendlyName>
+            <path>1320417458_02_IMG_1014_Pines-view.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417458_02_IMG_1014_Pines-view.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417458_02_IMG_1014_Pines-view.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=123&amp;img=1320417458_02_IMG_1014_Pines-view.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="site-plan">
+          <mediaitem id="media-1149">
+            <mediaFriendlyName>Site Plan Beachside Villas</mediaFriendlyName>
+            <link type="sitePlan-link">http://media.pafilia.cn/pages/inc/inc_mediaoverlay.php?targetURL=siteplan&amp;devID=15&amp;mediaFileName=media/123/9/123/1149</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="58.00" locationid="27"/>
+        <location name="Amenities" distance="4.00" locationid="28"/>
+        <location name="Beach-Sea" distance="0.00" locationid="29"/>
+        <location name="Golf Course" distance="39.00" locationid="30"/>
+        <location name="Marina" distance="13.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-232">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Peyia</suburb>
+      <coordinates>34.88663427491957, 32.35896045052284, 0</coordinates>
+      <name>Coral Vista</name>
+      <description><![CDATA[Incredible Location, Outstanding Architecture, Exceptional Views
+<br/>
+Coral Vista Private Residences enjoy one of the finest locations in Peyia.  Perched on a hilltop between Peyia and Kathikas, the plot commands exceptional views of the surrounding Mediterranean countryside and sea.  The location borders the Akamas National Park and the Pikni Pine forest, placing a wealth of beautiful scenery on the doorstep. 
+<br/>
+Although modern in appearance, the architectural design reflects Cypriot character and style, incorporating, traditional stone, timber and marble.  These traditional materials have been combined with an ultra-modern edge, resulting in enduring designs that fully exploit their spectacular setting.  Three villa styles are available, each airy and open in design, all feature large patio windows that blur the boundaries between inside and outside.  Villas have been carefully oriented to maximise views, and all feature a private garden complete with private swimming pool.
+<br/>
+Peyia village with its wealth of amenities is just 3km away, while Coral Bay with its blue flag sandy beach and excellent array of cafes and restaurants is just a five minute drive.]]></description>
+      <features><![CDATA[Property features coming soon...]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Handicapped,Guest,Residents</parking>
+      <media type="development-media">
+        <mediagroup type="brochures">
+          <mediaitem id="media-21462" type="brochure">
+            <mediaFriendlyName>PDF Brochure Coral Vista</mediaFriendlyName>
+            <link type="brochure-link">http://media.pafilia.cn/media/232/enCoralVista.pdf</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-18270">
+            <mediaFriendlyName>Photo Album JPG File Coral Vista</mediaFriendlyName>
+            <path>1.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=1.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-18271">
+            <mediaFriendlyName>Photo Album JPG File Coral Vista</mediaFriendlyName>
+            <path>2.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=2.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=2.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=2.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-18605">
+            <mediaFriendlyName>Photo Album JPG File Coral Vista</mediaFriendlyName>
+            <path>3.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=3.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=3.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=3.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-18606">
+            <mediaFriendlyName>Photo Album JPG File Coral Vista</mediaFriendlyName>
+            <path>4.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=4.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=4.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=4.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-18607">
+            <mediaFriendlyName>Photo Album JPG File Coral Vista</mediaFriendlyName>
+            <path>5.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=5.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=5.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=232&amp;img=5.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="site-plan">
+          <mediaitem id="media-18272">
+            <mediaFriendlyName>Site Plan Coral Vista</mediaFriendlyName>
+            <link type="sitePlan-link">http://media.pafilia.cn/pages/inc/inc_mediaoverlay.php?targetURL=siteplan&amp;devID=15&amp;mediaFileName=media/232/9/232/18272</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="25.00" locationid="27"/>
+        <location name="Amenities" distance="1.00" locationid="28"/>
+        <location name="Beach-Sea" distance="2.00" locationid="29"/>
+        <location name="Marina" distance="3.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-358">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Konia</suburb>
+      <coordinates></coordinates>
+      <name>Konia Green</name>
+      <description><![CDATA[<p>Vista is located in a prominent hillside residential suburb of Limassol with beautiful coastal views. It provides an enchanting community combining modern elegance with Mediterranean design in a quiet neighbourhood, just minutes from the city.  The development comprises twenty 2-bedroom townhouses, each with private roof garden, situated around a large residents pool and sun terrace.  The contemporary homes, feature open plan layouts, airy interiors, and high quality materials and fixtures.</p>]]></description>
+      <features><![CDATA[Property features coming soon...]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Handicapped,Residents</parking>
+      <deliveryDate>2024-02-20</deliveryDate>
+      <media type="development-media"/>
+      <distances unit="km"/>
+    </development>
+    <development id="development-361">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Pafos</suburb>
+      <coordinates></coordinates>
+      <name>Pafilia Plaza</name>
+      <description><![CDATA[<p>Vista is located in a prominent hillside residential suburb of Limassol with beautiful coastal views. It provides an enchanting community combining modern elegance with Mediterranean design in a quiet neighbourhood, just minutes from the city.  The development comprises twenty 2-bedroom townhouses, each with private roof garden, situated around a large residents pool and sun terrace.  The contemporary homes, feature open plan layouts, airy interiors, and high quality materials and fixtures.</p>]]></description>
+      <features><![CDATA[Property features coming soon...]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <deliveryDate>2023-06-24</deliveryDate>
+      <pool type="communal" count="1"/>
+      <media type="development-media"/>
+      <distances unit="km"/>
+    </development>
+    <development id="development-364">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Konia</suburb>
+      <coordinates></coordinates>
+      <name>Konia Residences</name>
+      <description><![CDATA[<p>Vista is located in a prominent hillside residential suburb of Limassol with beautiful coastal views. It provides an enchanting community combining modern elegance with Mediterranean design in a quiet neighbourhood, just minutes from the city.  The development comprises twenty 2-bedroom townhouses, each with private roof garden, situated around a large residents pool and sun terrace.  The contemporary homes, feature open plan layouts, airy interiors, and high quality materials and fixtures.</p>]]></description>
+      <features><![CDATA[Property features coming soon...]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <deliveryDate>2028-06-21</deliveryDate>
+      <media type="development-media"/>
+      <distances unit="km"/>
+    </development>
+    <development id="development-365">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Pafos</suburb>
+      <coordinates></coordinates>
+      <name>Elysia Blu</name>
+      <description><![CDATA[<p>Vista is located in a prominent hillside residential suburb of Limassol with beautiful coastal views. It provides an enchanting community combining modern elegance with Mediterranean design in a quiet neighbourhood, just minutes from the city.  The development comprises twenty 2-bedroom townhouses, each with private roof garden, situated around a large residents pool and sun terrace.  The contemporary homes, feature open plan layouts, airy interiors, and high quality materials and fixtures.</p>]]></description>
+      <features><![CDATA[Property features coming soon...]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Handicapped,Guest,Residents</parking>
+      <deliveryDate>2027-11-16</deliveryDate>
+      <pool type="communal" count="2"/>
+      <media type="development-media"/>
+      <distances unit="km"/>
+    </development>
+    <development id="development-367">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Konia</suburb>
+      <coordinates></coordinates>
+      <name>Konia Townhouses</name>
+      <description><![CDATA[<p>Vista is located in a prominent hillside residential suburb of Limassol with beautiful coastal views. It provides an enchanting community combining modern elegance with Mediterranean design in a quiet neighbourhood, just minutes from the city.  The development comprises twenty 2-bedroom townhouses, each with private roof garden, situated around a large residents pool and sun terrace.  The contemporary homes, feature open plan layouts, airy interiors, and high quality materials and fixtures.</p>]]></description>
+      <features><![CDATA[Property features coming soon...]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <deliveryDate>2028-05-24</deliveryDate>
+      <media type="development-media"/>
+      <distances unit="km"/>
+    </development>
+    <development id="development-126">
+      <country>Cyprus</country>
+      <province>Pafos</province>
+      <city>Pafos</city>
+      <suburb>Tsada</suburb>
+      <coordinates> 34.82332554279817, 32.49812758506354, 0</coordinates>
+      <name>Minthis</name>
+      <description><![CDATA[<p>
+At its heart, Minthis is about enrichment; the timeless spirit of the landscape offers true escapism, where time is a treasure to be spent recharging and reconnecting. The pioneering architecture is light-filled and energising, designed to frame soul-stirring panoramas and connect residents with the refined simplicity of authentic Cypriot life.
+Resting in a breathtaking hilltop location, overlooking charming villages, majestic mountains and vineyards under an endless sky, Minthis redefines holistic living. At this residential retreat, embraced by herb-scented breezes and panoramic views, every home is a masterpiece, every breath is restorative and every moment is beautiful.
+By day, fill your hours with adventure, from golf, mountain biking, horse riding to the nature trails, shop and socialise in The Plateia or immerse yourself in the tranquility of the hillside, where sophisticated wellness facilities and peaceful pathways take you to another level of wellbeing. By night, sip local wine to live music and lose yourself in the velvet tarpaulin of sky studded with infinite stars.
+</p>
+<p>
+Immerse yourself in the beauty of life at Minthis.
+</p>
+<p>
+
+</p>]]></description>
+      <features><![CDATA[Stunning panoranic mountain & coastal views, Clubhouse with restaurant & conference facilities, Spa & Health Club, Local amenity shop, Village centre, Tennis academy, Children's playground, Nature paths, Bird watching & lookout point, Vineyards & olive groves, Monastery]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Residents,guest,handicapped</parking>
+      <media type="development-media">
+        <mediagroup type="brochures">
+          <mediaitem id="media-23251" type="brochure">
+            <mediaFriendlyName>Brochure PDF File Minthis</mediaFriendlyName>
+            <link type="brochure-link">http://media.pafilia.cn/media/126/MH_2018_EN.pdf</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="photos">
+          <mediaitem id="media-15800">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>5-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=5-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15801">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>6-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=6-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=6-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=6-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15802">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>7-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=7-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=7-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=7-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15803">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>8-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=8-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=8-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=8-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15804">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>9-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=9-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=9-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=9-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15805">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>10-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=10-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=10-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=10-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15806">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>11-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=11-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=11-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=11-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15807">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>12-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=12-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=12-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=12-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15809">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>13-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=13-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=13-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=13-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15810">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>14-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=14-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=14-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=14-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15811">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>15-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=15-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=15-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=15-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15812">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>16-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=16-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=16-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=16-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15813">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>17-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=17-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=17-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=17-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15814">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>18-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=18-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=18-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=18-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+          <mediaitem id="media-15815">
+            <mediaFriendlyName>Photo Album JPG File Minthis</mediaFriendlyName>
+            <path>19-2018.jpg</path>
+            <link type="smallphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=19-2018.jpg&amp;logo=&amp;h=75&amp;w=100&amp;type=1</link>
+            <link type="mediumphoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=19-2018.jpg&amp;logo=&amp;h=225&amp;w=300&amp;type=1</link>
+            <link type="largephoto-link">http://media.pafilia.cn/api/property/img.php?development=126&amp;img=19-2018.jpg&amp;logo=&amp;h=768&amp;w=1027&amp;type=1</link>
+          </mediaitem>
+        </mediagroup>
+        <mediagroup type="video">
+          <mediaitem id="media-9258">
+            <mediaFriendlyName>Video Minthis</mediaFriendlyName>
+            <link type="video-file-link">http://media.pafilia.cn/media/126/5/1.flv</link>
+          </mediaitem>
+        </mediagroup>
+      </media>
+      <distances unit="km">
+        <location name="Airport" distance="23.00" locationid="27"/>
+        <location name="Amenities" distance="3.00" locationid="28"/>
+        <location name="Beach-Sea" distance="16.00" locationid="29"/>
+        <location name="Golf Course" distance="0.00" locationid="30"/>
+        <location name="Marina" distance="16.00" locationid="31"/>
+      </distances>
+    </development>
+    <development id="development-320">
+      <country>Cyprus</country>
+      <province>Limassol</province>
+      <city>Limassol</city>
+      <suburb>Limassol</suburb>
+      <coordinates></coordinates>
+      <name>Neo</name>
+      <description><![CDATA[<p>Vista is located in a prominent hillside residential suburb of Limassol with beautiful coastal views. It provides an enchanting community combining modern elegance with Mediterranean design in a quiet neighbourhood, just minutes from the city.  The development comprises twenty 2-bedroom townhouses, each with private roof garden, situated around a large residents pool and sun terrace.  The contemporary homes, feature open plan layouts, airy interiors, and high quality materials and fixtures.</p>]]></description>
+      <features><![CDATA[Property features coming soon...]]></features>
+      <hasTitleDeed></hasTitleDeed>
+      <parking>Handicapped,Guest,Residents</parking>
+      <deliveryDate>2018-06-23</deliveryDate>
+      <pool type="communal" count="2"/>
+      <media type="development-media"/>
+      <distances unit="km"/>
+    </development>
+  </developments>
+</root>
