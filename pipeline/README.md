@@ -12,8 +12,20 @@ Live feed URL (pasted in bazaraki Profile → Settings → XML settings):
   (more photos, key-ready, 3-bed villas / 1–2-bed apartments), max 2 per town.
 - `generate.py` — emit `bazaraki.xml` in bazaraki's format. Pafilia photos point to `../images/*.jpg`.
 - `regenerate.sh` — runs the whole chain and copies the result to the repo root. `--fetch` refreshes feeds.
+- `merge_manual.py` — splices the agency's own listings into `../bazaraki.xml` (keeps the 14 developer
+  picks verbatim, appends manual ads with `external_id=oie-<id>`). Reads `manual_ads_snapshot.json`.
+- `manual_ads_snapshot.json` — snapshot of the 43 One Island Estate manual ads (author 9107815), pulled
+  from bazaraki's own `/api/items/<id>/` (rubric, district, price, attrs, images, description, coords).
 - `feeds/` — point-in-time snapshots (2026-08-01) so a rebuild works even if a feed URL changes.
 - `bazaraki_xml_format.txt` — bazaraki's official XML format doc (verbatim).
+
+## Re-scraping the agency's own listings (for merge_manual.py)
+Bazaraki is behind Cloudflare, so this needs a real browser (not curl). In a browser on bazaraki.com:
+1. Open `https://www.bazaraki.com/items/author/9107815/` — collect every `/adv/<id>/` id on the page.
+2. For each id `fetch('/api/items/<id>/')`; keep those whose `external_id` is empty (the manual ones —
+   ours start with `ari-/lep-/paf-`). Save `{id, rubric, district: city_districts[0], price, title, desc,
+   neg, exch, wa, lat, lon, attrs (strip attrs__ prefix), imgs: images[].orig}` → `manual_ads_snapshot.json`.
+3. Run `python3 merge_manual.py` (title stop-words like "for sale" are stripped; images capped at 24).
 
 ## Update the feed (one flow)
 ```bash

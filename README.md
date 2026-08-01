@@ -1,48 +1,39 @@
-# Bazaraki XML — 15 объявлений (продажа, €1–2 млн)
+# Bazaraki XML feed — One Island Estates
 
-Файл `bazaraki.xml` — готовый фид в формате Bazaraki. 15 объектов: по 5 от каждого застройщика,
-размазаны по диапазону €1 000 000 – €2 000 000, приоритет ликвидности и разных локаций.
+Self-hosted XML feed imported by **bazaraki.com** (Profile → Settings → XML settings).
+Live URL pasted in the cabinet:
 
-## Что внутри
+```
+https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/bazaraki.xml
+```
 
-| № | € | Объект | Локация | Категория | Фото |
-|---|---|---|---|---|---|
-| Aristo |||||
-| 1 | 1 100 000 | 3-сп. вилла с бассейном | Peyia | Houses (678) | 3 |
-| 2 | 1 280 000 | 3-сп. вилла (готова) | Kouklia/Venus Rock | Houses | 16 |
-| 3 | 1 583 000 | 3-сп. вилла | Kouklia/Venus Rock | Houses | 2 |
-| 4 | 1 750 000 | 4-сп. вилла | Peyia | Houses | 6 |
-| 5 | 2 000 000 | 5-сп. вилла | Limassol | Houses | 16 |
-| Leptos |||||
-| 6 | 1 040 000 | 3-сп. вилла | Tsada | Houses | 8 |
-| 7 | 1 395 000 | 3-сп. вилла | Tala/Kamares | Houses | 7 |
-| 8 | 1 570 000 | 2-сп. апартамент | Limassol/Cavalli Tower | Apartments (3528) | 16 |
-| 9 | 1 622 000 | 2-сп. апартамент | Limassol/Cavalli Tower | Apartments | 16 |
-| 10 | 1 950 000 | 3-сп. вилла | Chloraka | Houses | 10 |
-| Pafilia |||||
-| 11 | 1 070 000 | 3-сп. вилла | Yermasoyia/Lana | Houses | 6 |
-| 12 | 1 215 000 | 3-сп. вилла | Tsada/Minthis | Houses | 6 |
-| 13 | 1 420 000 | 3-сп. вилла | Tsada/Minthis | Houses | 6 |
-| 14 | 1 700 000 | 3-сп. вилла | Latsi/Amorosa | Houses | 8 |
+Bazaraki re-fetches this file every ~1–3 hours and syncs the account to it.
+**The feed is the master list:** any ad that must stay live has to be in this file.
 
-Итого **14 объявлений, все с фото** (Konia убрана из-за отсутствия фото). Все ссылки на фото проверены.
+## Current composition — 57 ads
+| Group | Count | What |
+|---|---|---|
+| Developer picks (€1–2M) | 14 | Auto-selected sale objects: **Aristo** 5, **Leptos** 5, **Pafilia** 4 (villas + Limassol penthouses). external_id `ari-/lep-/paf-…` |
+| One Island Estates own listings | 43 | The agency's own manually-created ads, pulled from the public profile (author 9107815) so bazaraki stops deleting them. external_id `oie-<id>` |
 
-## Как выложить на GitHub и подключить к Bazaraki
+By category: 28 houses/villas (sale, rubric 678), 26 apartments (sale, 3528), 2 rentals (3529), 1 commercial (2405).
 
-1. Зайди на https://github.com → **New repository** → имя, например `bazaraki-feed`, тип **Public** → Create.
-2. На странице репозитория: **Add file → Upload files** → перетащи `bazaraki.xml` → **Commit changes**.
-3. Открой файл в репозитории, нажми кнопку **Raw**. Скопируй URL из адресной строки — он вида:
-   `https://raw.githubusercontent.com/<логин>/bazaraki-feed/main/bazaraki.xml`
-4. Вставь этот URL в личном кабинете Bazaraki: **Profile → Settings → XML settings** → поле фида → **Save feed**.
-5. Bazaraki подтягивает файл раз в ~1–3 часа. После первой загрузки объявления уходят на модерацию.
+## Files
+- `bazaraki.xml` — the feed (this is what bazaraki reads).
+- `images/` — Pafilia photos re-hosted as `.jpg` (their CDN URLs end in `&type=1`, which bazaraki rejects).
+- `pipeline/` — reproducible build: `build.py → sel_pick.py → generate.py` (the 14 developer picks),
+  `merge_manual.py` (splice in the 43 own listings), `fetch.sh`, `regenerate.sh`, feed snapshots,
+  `bazaraki_xml_format.txt`, and `pipeline/README.md` with all the reference IDs.
 
-**Обновление:** когда нужно поменять объекты/цены — я пересобираю `bazaraki.xml`, ты заливаешь ту же
-кнопку **Upload files** (перезаписать) в тот же репозиторий. URL остаётся прежним.
+## ⚠️ Rule while the feed is connected
+**Do not add ads through the bazaraki web form** — the next sync will delete them. Add every new ad to
+this feed instead. To change anything (add/remove objects, prices, statuses), update `bazaraki.xml` and push —
+the URL never changes, no re-login needed.
 
-## Допущения (при необходимости поправлю и пересоберу)
-- **Готовность:** у всех кроме готовой виллы Aristo №2 стоит «Under construction» (в фидах нет точного
-  статуса по юниту).
-- **Энергоэффективность:** Aristo — реальные классы из фида; Leptos и Pafilia — «In Progress»
-  (класса в фиде нет).
-- **Фото Pafilia** взяты с CDN застройщика (`media.pafilia.cn`); у Neo и Konia фото недоступны, поэтому
-  Pafilia = Lana + Minthis×2 + Amorosa (4 объекта, все с фото).
+## Updating
+- Developer picks: `cd pipeline && ./regenerate.sh --fetch`
+- Own listings: re-scrape the profile and re-run `merge_manual.py` (needs a real browser — bazaraki is behind
+  Cloudflare; see `pipeline/README.md`).
+- Then from the repo root: `git add -A && git commit -m "update feed" && git push`.
+
+Last verified: bazaraki **check link → Success 57 / Fail 0**.
