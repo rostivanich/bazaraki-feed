@@ -55,52 +55,44 @@ def norm_img(u):
     if u.startswith("//"): return "https:"+u
     return u
 
-def project_name(r):
-    proj = r["proj"] or ""
-    if not proj and r.get("desc"):
-        d = clean_text(r["desc"])
-        m = re.search(r"located (?:in|at|within) (?:the )?([A-Z][A-Za-z0-9 '&-]{2,34}?)[,\.\n]", d)
-        if m: proj = m.group(1)
-    proj = re.sub(r"#.*$","",proj)
-    proj = re.sub(r"\(.*$","",proj)                                   # drop parentheticals
-    proj = re.sub(r"\b(Phase|Block|Floor|Lofos|Qualify|Plot|Type|No\.?)\b.*","",proj,flags=re.I)
-    return re.sub(r"[\s\-,–]+$","",proj).strip(" -,–")
+# Developer names and complex/project names are deliberately NOT shown in title/description
+# (buyers must not be able to reach the developer directly). Exact town/village IS shown.
+# Project-brand area names are replaced with the real village.
+def town_of(r):
+    town = r["town"].split("/")[0].strip()
+    return {"Venus Rock":"Kouklia","Kamares Village":"Tala"}.get(town, town)
 
 def title_for(r):
     typ = "Villa" if r["rubric"]==678 else ("Penthouse" if r["typ"]=="8" else "Apartment")
-    town = r["town"].split("/")[0].strip()
-    town = {"Venus Rock":"Kouklia","Kamares Village":"Tala"}.get(town, town)
-    proj = project_name(r)
     beds = "Studio" if str(r["beds"])=="0" else f"{r['beds']} bedroom"
-    t = f"{beds} {typ} in {town}" + (" with pool" if r["pool"] else "")
-    if proj and proj.lower()!=town.lower() and len(t)+len(proj)+3 <= 70:
-        t = f"{t} – {proj}"
-    return re.sub(r"[\s\-,–(]+$","",t[:70]).strip()
+    t = f"{beds} {typ} in {town_of(r)}"
+    if r["pool"] and r["rubric"]==678:
+        t += " with private pool"
+    return re.sub(r"[\s\-,(]+$","",t[:70]).strip()
 
 COND={"10":"Brand new","20":"Resale","30":"Under construction"}
-ENE={"10":"A","15":"B+","20":"B","30":"C","40":"D","50":"E","60":"F","70":"G","90":"Energy rating in progress","80":"N/A"}
+ENE={"10":"A","15":"B+","20":"B","30":"C","40":"D","50":"E","60":"F","70":"G","90":"rating in progress","80":"N/A"}
+SIGNATURE = "A.P ONE ISLAND ESTATES\nReg. 1216 | Lic 627"
 
 def description_for(r):
     typ = "villa" if r["rubric"]==678 else ("penthouse" if r["typ"]=="8" else "apartment")
-    town = r["town"].split("/")[0].strip()
+    beds = "studio" if str(r["beds"])=="0" else f"{r['beds']}-bedroom"
+    town = town_of(r)
     parts=[]
-    body = clean_text(r.get("desc",""))
-    if body: parts.append(body[:6000])
-    specs=[]
-    specs.append(f"Property type: {typ.capitalize()}")
-    specs.append(f"Bedrooms: {'Studio' if str(r['beds'])=='0' else r['beds']}")
-    if r.get("baths"): specs.append(f"Bathrooms: {r['baths']}")
-    if r.get("area"): specs.append(f"Covered area: {r['area']} m²")
-    if r.get("plot"): specs.append(f"Plot area: {r['plot']} m²")
-    if r["pool"]: specs.append("Private swimming pool")
-    specs.append(f"Location: {town}, Cyprus")
-    specs.append(f"Condition: {COND[r['cond']]}")
-    specs.append(f"Energy efficiency: {ENE[r['energy']]}")
-    specs.append(f"Developer: {r['dev']}")
-    parts.append("Property details:\n- " + "\n- ".join(specs))
+    parts.append(f"An exclusive {beds} {typ} in {town}, Cyprus, a modern high-specification "
+                 f"new-build property ideal for both comfortable living and investment.")
+    feat=["Key features:"]
+    feat.append(f"- {typ.capitalize()}, {beds}" + (f", {r['baths']} bathrooms" if r.get("baths") else ""))
+    if r.get("area"): feat.append(f"- Covered area approx. {r['area']} m²")
+    if r["rubric"]==678 and r.get("plot"): feat.append(f"- Plot approx. {r['plot']} m²")
+    if r["pool"]: feat.append("- Private swimming pool")
+    feat.append(f"- Location: {town}, Cyprus")
+    feat.append("- " + ("Brand new, ready to move in" if r["cond"]=="10" else "Currently under construction"))
+    feat.append(f"- Energy efficiency: {ENE[r['energy']]}")
+    parts.append("\n".join(feat))
     parts.append("Presented by our agency. Contact us for viewings, floor plans and full price list.")
-    txt="\n\n".join(parts)
-    return escape(txt, {'"':"&quot;","'":"&apos;"})
+    parts.append(SIGNATURE)
+    return escape("\n\n".join(parts), {'"':"&quot;","'":"&apos;"})
 
 def ext_id(r):
     raw=f"{r['dev'][:3].lower()}-{r['ref']}"
