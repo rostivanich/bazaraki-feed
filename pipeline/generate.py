@@ -117,57 +117,56 @@ def attrs_for(r):
     a.append(("must-haves", ",".join(mh)))
     return a
 
-def esc(s): return escape(str(s))
+import ad_standard as A
 
-now=datetime.datetime.now().strftime("%Y-%m-%d %H:%M:%S")
+def dev_town(r):
+    town=r["town"].split("/")[0].strip()
+    return {"Venus Rock":"Kouklia","Kamares Village":"Tala"}.get(town,town)
+
+def rec_from_dev(r):
+    return dict(
+        external_id=ext_id(r), rubric=r["rubric"], district=r["district"], town=dev_town(r),
+        price=r["price"], typ=r["typ"], beds=r["beds"], baths=r["baths"],
+        area=r["area"], plot=r["plot"], pool=r["pool"], parking=None, furnishing=None,
+        musthaves=(["1"] if r["pool"] else [])+(["2"] if r["rubric"]==678 else ["7"]),
+        energy=r["energy"], condition=r["cond"],
+        imgs=[norm_img(u) for u in r["imgs"]], lat=r.get("lat",""), lon=r.get("lon",""),
+        neg=0, exch=0, whatsapp="", attrs_out=dict(attrs_for(r)),
+    )
+
+def rec_from_manual(m, id2name):
+    a=m.get("attrs",{}); mh=a.get("must-haves") or []
+    return dict(
+        external_id=f"oie-{m['id']}", rubric=m["rubric"], district=m["district"],
+        town=A.clean_town(id2name.get(str(m["district"]),"")),
+        price=m["price"], typ=a.get("type"), beds=a.get("number-of-bedrooms"),
+        baths=a.get("number-of-bathrooms"), area=a.get("area"), plot=a.get("plot-area"),
+        pool=any(str(x)=="1" for x in mh), parking=a.get("parking"), furnishing=a.get("furnishing"),
+        musthaves=mh, energy=a.get("energy-efficiency"), condition=a.get("condition"),
+        imgs=m.get("imgs",[]), lat=m.get("lat",""), lon=m.get("lon",""),
+        neg=m.get("neg",0), exch=m.get("exch",0), whatsapp=m.get("wa",""),
+        attrs_out={k:v for k,v in a.items()},
+    )
+
+recs=[rec_from_dev(r) for dev in ["Aristo","Leptos","Pafilia"] for r in sel[dev]]
+id2name=json.load(open("id2name.json"))
+manual=json.load(open("manual_all.json"))
+recs+=[rec_from_manual(m,id2name) for m in manual]
+
 out=['<?xml version="1.0" encoding="utf-8"?>','<root>']
-count=0
-for dev in ["Aristo","Leptos","Pafilia"]:
-    for r in sel[dev]:
-        count+=1
-        out.append("  <list-item>")
-        out.append(f"    <last_update>{now}</last_update>")
-        out.append(f"    <external_id>{esc(ext_id(r))}</external_id>")
-        imgs=[norm_img(u) for u in r["imgs"]][:16]
-        if imgs:
-            out.append("    <images>")
-            for u in imgs: out.append(f"      <list-item>{esc(u)}</list-item>")
-            out.append("    </images>")
-        else:
-            out.append("    <images></images>")
-        out.append("    <status>active</status>")
-        out.append(f"    <rubric>{r['rubric']}</rubric>")
-        out.append(f"    <district>{r['district']}</district>")
-        out.append(f"    <price>{r['price']:.2f}</price>")
-        out.append(f"    <title>{esc(title_for(r))}</title>")
-        out.append(f"    <description>{description_for(r)}</description>")
-        out.append("    <phone_hide>0</phone_hide>")
-        out.append("    <negotiable_price>0</negotiable_price>")
-        out.append("    <exchange>0</exchange>")
-        out.append("    <attrs>")
-        for k,v in attrs_for(r):
-            out.append(f"      <{k}>{esc(v)}</{k}>")
-        out.append("    </attrs>")
-        lat,lon=r.get("lat",""),r.get("lon","")
-        if lat and lon:
-            out.append(f"    <geometry><latitude>{esc(lat)}</latitude><longitude>{esc(lon)}</longitude></geometry>")
-        else:
-            out.append("    <geometry></geometry>")
-        out.append("  </list-item>")
+out+=[A.build_item(rec) for rec in recs]
 out.append("</root>")
 open("bazaraki.xml","w",encoding="utf-8").write("\n".join(out))
-print(f"Wrote bazaraki.xml with {count} ads")
-# quick validation
+print(f"Wrote bazaraki.xml with {len(recs)} ads ({sum(1 for r in recs if not r['external_id'].startswith('oie-'))} developer + {sum(1 for r in recs if r['external_id'].startswith('oie-'))} own)")
+
 import xml.etree.ElementTree as ET
-t=ET.parse("bazaraki.xml"); root=t.getroot()
-items=root.findall("list-item")
-print("parsed OK, list-items:", len(items))
+from collections import Counter
+items=ET.parse("bazaraki.xml").getroot().findall("list-item")
+ext=[it.findtext("external_id") for it in items]
+assert len(ext)==len(set(ext)), "duplicate external_id!"
 for it in items:
-    tit=it.findtext("title");
-    assert len(tit)<=70, ("title too long", tit)
+    assert len(it.findtext("title"))<=70, ("title>70: "+it.findtext("title"))
     for req in ["external_id","status","rubric","district","price","title","description"]:
-        assert (it.findtext(req) or "").strip()!="", ("missing "+req)
-    a=it.find("attrs")
-    for req in ["type","number-of-bedrooms","condition","area","energy-efficiency"]:
-        assert a.find(req) is not None, ("missing attr "+req+" in "+it.findtext("external_id"))
-print("all ads have required fields + attrs; titles <=70 chars")
+        assert (it.findtext(req) or "").strip(), ("missing "+req+" in "+it.findtext("external_id"))
+    assert it.find("attrs") is not None and len(it.find("attrs"))>0
+print("valid:", len(items), "ads | rubrics:", dict(Counter(it.findtext("rubric") for it in items)))

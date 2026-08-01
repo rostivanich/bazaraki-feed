@@ -10,10 +10,15 @@ Live feed URL (pasted in bazaraki Profile → Settings → XML settings):
   field to bazaraki (rubric, district id, type, condition, energy, area, images, geo…).
 - `sel_pick.py` — pick **5 per developer**, spread across the price band, ranked by liquidity
   (more photos, key-ready, 3-bed villas / 1–2-bed apartments), max 2 per town.
-- `generate.py` — emit `bazaraki.xml` in bazaraki's format. Pafilia photos point to `../images/*.jpg`.
+- `ad_standard.py` — **the single ad standard**: `build_item()` / `std_title()` / `std_description()`.
+  Every ad (developer + own) goes through it → one house style, no developer/complex names, agency
+  signature. See `AD_TEMPLATE_SAMPLE.md` for the rules and a rendered example.
+- `generate.py` — builds the **whole 57-ad feed**: 14 developer picks (from the feeds) + 43 own listings
+  (from `manual_ads_snapshot.json` + `district_id2name.json`), all emitted via `ad_standard.build_item`.
+  Pafilia photos point to `../images/*.jpg`.
+- `district_id2name.json` — bazaraki city_district id → town name (for the own-listing town labels).
 - `regenerate.sh` — runs the whole chain and copies the result to the repo root. `--fetch` refreshes feeds.
-- `merge_manual.py` — splices the agency's own listings into `../bazaraki.xml` (keeps the 14 developer
-  picks verbatim, appends manual ads with `external_id=oie-<id>`). Reads `manual_ads_snapshot.json`.
+- `merge_manual.py` — *superseded* by generate.py's unified build (kept for history).
 - `manual_ads_snapshot.json` — snapshot of the 43 One Island Estate manual ads (author 9107815), pulled
   from bazaraki's own `/api/items/<id>/` (rubric, district, price, attrs, images, description, coords).
 - `feeds/` — point-in-time snapshots (2026-08-01) so a rebuild works even if a feed URL changes.

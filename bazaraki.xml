@@ -1,7 +1,6 @@
 <?xml version="1.0" encoding="utf-8"?>
 <root>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>ari-ARD00000771</external_id>
     <images>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/05/13/01__1126_04_Type-3D_Back.jpg</list-item>
@@ -13,13 +12,14 @@
     <district>5372</district>
     <price>1100000.00</price>
     <title>3 bedroom Villa in Peyia with private pool</title>
-    <description>An exclusive 3-bedroom villa in Peyia, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Peyia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom
 - Covered area approx. 308 m²
 - Plot approx. 1075 m²
 - Private swimming pool
+- Garden
 - Location: Peyia, Cyprus
 - Currently under construction
 - Energy efficiency: A
@@ -44,7 +44,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.88072200</latitude><longitude>32.36119400</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>ari-ARD00000725</external_id>
     <images>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2026/07/24/20260706_120120.jpg</list-item>
@@ -69,13 +68,14 @@ Reg. 1216 | Lic 627</description>
     <district>5835</district>
     <price>1280000.00</price>
     <title>3 bedroom Villa in Kouklia with private pool</title>
-    <description>An exclusive 3-bedroom villa in Kouklia, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Kouklia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom
 - Covered area approx. 206 m²
 - Plot approx. 1270 m²
 - Private swimming pool
+- Garden
 - Location: Kouklia, Cyprus
 - Brand new, ready to move in
 - Energy efficiency: B
@@ -100,7 +100,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.69908300</latitude><longitude>32.60230600</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>ari-ARD00000269</external_id>
     <images>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/05/13/GolfVillasVenusRockImperialResidences-7.jpg</list-item>
@@ -111,13 +110,14 @@ Reg. 1216 | Lic 627</description>
     <district>5835</district>
     <price>1583000.00</price>
     <title>3 bedroom Villa in Kouklia with private pool</title>
-    <description>An exclusive 3-bedroom villa in Kouklia, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Kouklia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom
 - Covered area approx. 308 m²
 - Plot approx. 1142 m²
 - Private swimming pool
+- Garden
 - Location: Kouklia, Cyprus
 - Currently under construction
 - Energy efficiency: A
@@ -142,7 +142,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.70275000</latitude><longitude>32.61258300</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>ari-ARD00001668</external_id>
     <images>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2026/03/30/0_VIEWPOINT-HILLS_1120-1121_Front-Site.jpg</list-item>
@@ -157,13 +156,14 @@ Reg. 1216 | Lic 627</description>
     <district>5372</district>
     <price>1750000.00</price>
     <title>4 bedroom Villa in Peyia with private pool</title>
-    <description>An exclusive 4-bedroom villa in Peyia, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 4-bedroom villa in Peyia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 4-bedroom
 - Covered area approx. 481 m²
 - Plot approx. 1342 m²
 - Private swimming pool
+- Garden
 - Location: Peyia, Cyprus
 - Currently under construction
 - Energy efficiency: A
@@ -188,7 +188,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.88072200</latitude><longitude>32.36119400</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>ari-V01</external_id>
     <images>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/12/18/Road-View-1.jpg</list-item>
@@ -207,19 +206,22 @@ Reg. 1216 | Lic 627</description>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/12/18/Living-Room-1.jpg</list-item>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/12/18/Kitchen-1.jpg</list-item>
       <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/12/18/Bedroom.jpg</list-item>
+      <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/12/18/Kitchen.jpg</list-item>
+      <list-item>https://aristodevelopers.com/storage/aristo/projects/2025/12/18/Gym.jpg</list-item>
     </images>
     <status>active</status>
     <rubric>678</rubric>
     <district>5690</district>
     <price>2000000.00</price>
     <title>5 bedroom Villa in Limassol with private pool</title>
-    <description>An exclusive 5-bedroom villa in Limassol, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 5-bedroom villa in Limassol, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 5-bedroom
 - Covered area approx. 555 m²
 - Plot approx. 750 m²
 - Private swimming pool
+- Garden
 - Location: Limassol, Cyprus
 - Currently under construction
 - Energy efficiency: A
@@ -244,7 +246,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.72088100</latitude><longitude>33.03661200</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>lep-V-OLY-3-15</external_id>
     <images>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img285.jpg</list-item>
@@ -261,12 +262,13 @@ Reg. 1216 | Lic 627</description>
     <district>5081</district>
     <price>1040000.00</price>
     <title>3 bedroom Villa in Tsada with private pool</title>
-    <description>An exclusive 3-bedroom villa in Tsada, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Tsada, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom, 2 bathrooms
 - Covered area approx. 141 m²
 - Private swimming pool
+- Garden
 - Location: Tsada, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -291,7 +293,6 @@ Reg. 1216 | Lic 627</description>
     <geometry></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>lep-V-KAM-3-434B</external_id>
     <images>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2025/12/434B-KAMARES-2-scaled.jpg</list-item>
@@ -307,12 +308,13 @@ Reg. 1216 | Lic 627</description>
     <district>5154</district>
     <price>1395000.00</price>
     <title>3 bedroom Villa in Tala with private pool</title>
-    <description>An exclusive 3-bedroom villa in Tala, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Tala, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom, 2 bathrooms
 - Covered area approx. 336 m²
 - Private swimming pool
+- Garden
 - Location: Tala, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -337,7 +339,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.84730400102783</latitude><longitude>32.435503039171046</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>lep-A-LBM-CT-3-1603</external_id>
     <images>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img401-1.jpg</list-item>
@@ -356,18 +357,24 @@ Reg. 1216 | Lic 627</description>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img366-1.jpg</list-item>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/Blu-Marine-3rd-Floor-301_page-0005-1.jpg</list-item>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img391-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img406-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img410-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img371-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/04/1-2.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/07/Limassol-Blu-Marine-3-bed-Type-D-Living-Room-e1728625009451.jpg</list-item>
     </images>
     <status>active</status>
     <rubric>3528</rubric>
     <district>5690</district>
     <price>1570000.00</price>
     <title>2 bedroom Apartment in Limassol</title>
-    <description>An exclusive 2-bedroom apartment in Limassol, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 2-bedroom apartment in Limassol, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Apartment, 2-bedroom, 2 bathrooms
 - Covered area approx. 157 m²
 - Private swimming pool
+- Balcony
 - Location: Limassol, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -392,7 +399,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.66922664327782</latitude><longitude>33.03133892567191</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>lep-A-LBM-CT-2-1803</external_id>
     <images>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2026/01/11.jpg</list-item>
@@ -411,18 +417,24 @@ Reg. 1216 | Lic 627</description>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img366-1.jpg</list-item>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/Blu-Marine-3rd-Floor-301_page-0005-1.jpg</list-item>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img391-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img406-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img410-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/img371-1.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/04/1-2.jpg</list-item>
+      <list-item>https://www.leptosestates.com/wp-content/uploads/2023/07/Limassol-Blu-Marine-3-bed-Type-D-Living-Room-e1728625009451.jpg</list-item>
     </images>
     <status>active</status>
     <rubric>3528</rubric>
     <district>5690</district>
     <price>1622000.00</price>
     <title>2 bedroom Apartment in Limassol</title>
-    <description>An exclusive 2-bedroom apartment in Limassol, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 2-bedroom apartment in Limassol, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Apartment, 2-bedroom, 2 bathrooms
 - Covered area approx. 157 m²
 - Private swimming pool
+- Balcony
 - Location: Limassol, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -447,7 +459,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.66922664327782</latitude><longitude>33.03133892567191</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>lep-V-ADN-3-93</external_id>
     <images>
       <list-item>https://www.leptosestates.com/wp-content/uploads/2023/05/ADONIS_-21-scaled.jpg</list-item>
@@ -466,12 +477,13 @@ Reg. 1216 | Lic 627</description>
     <district>5568</district>
     <price>1950000.00</price>
     <title>3 bedroom Villa in Chloraka with private pool</title>
-    <description>An exclusive 3-bedroom villa in Chloraka, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Chloraka, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom, 4 bathrooms
 - Covered area approx. 212 m²
 - Private swimming pool
+- Garden
 - Location: Chloraka, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -496,7 +508,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.797691066500896</latitude><longitude>32.39550812588546</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>paf-Lana-Villa-V4</external_id>
     <images>
       <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/lana-1.jpg</list-item>
@@ -511,12 +522,13 @@ Reg. 1216 | Lic 627</description>
     <district>5459</district>
     <price>1070000.00</price>
     <title>3 bedroom Villa in Yermasoyia</title>
-    <description>An exclusive 3-bedroom villa in Yermasoyia, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Yermasoyia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom, 3 bathrooms
 - Covered area approx. 159 m²
 - Plot approx. 380 m²
+- Garden
 - Location: Yermasoyia, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -542,7 +554,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.738198</latitude><longitude>33.081634</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>paf-Minthis-Phase-Lofos-Villa-12-Type-C</external_id>
     <images>
       <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/minthis-1.jpg</list-item>
@@ -557,12 +568,13 @@ Reg. 1216 | Lic 627</description>
     <district>5081</district>
     <price>1215000.00</price>
     <title>3 bedroom Villa in Tsada</title>
-    <description>An exclusive 3-bedroom villa in Tsada, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Tsada, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom, 2 bathrooms
 - Covered area approx. 161 m²
 - Plot approx. 363 m²
+- Garden
 - Location: Tsada, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -588,7 +600,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.82332554279817</latitude><longitude>32.49812758506354</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>paf-Minthis-Phase-Qualify-for-5-VAT-P1-424</external_id>
     <images>
       <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/minthis-1.jpg</list-item>
@@ -603,12 +614,13 @@ Reg. 1216 | Lic 627</description>
     <district>5081</district>
     <price>1420000.00</price>
     <title>3 bedroom Villa in Tsada</title>
-    <description>An exclusive 3-bedroom villa in Tsada, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Tsada, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom, 2 bathrooms
 - Covered area approx. 155 m²
 - Plot approx. 690 m²
+- Garden
 - Location: Tsada, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -634,7 +646,6 @@ Reg. 1216 | Lic 627</description>
     <geometry><latitude>34.82332554279817</latitude><longitude>32.49812758506354</longitude></geometry>
   </list-item>
   <list-item>
-    <last_update>2026-08-01 04:19:35</last_update>
     <external_id>paf-Amorosa-Villas-18</external_id>
     <images>
       <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/amorosa-1.jpg</list-item>
@@ -651,12 +662,13 @@ Reg. 1216 | Lic 627</description>
     <district>5744</district>
     <price>1700000.00</price>
     <title>3 bedroom Villa in Latsi</title>
-    <description>An exclusive 3-bedroom villa in Latsi, Cyprus, a modern high-specification new-build property ideal for both comfortable living and investment.
+    <description>An exclusive 3-bedroom villa in Latsi, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
 Key features:
 - Villa, 3-bedroom, 4 bathrooms
 - Covered area approx. 185 m²
 - Plot approx. 642 m²
+- Garden
 - Location: Latsi, Cyprus
 - Currently under construction
 - Energy efficiency: rating in progress
@@ -697,65 +709,22 @@ Reg. 1216 | Lic 627</description>
     <rubric>3528</rubric>
     <district>5836</district>
     <price>351750.00</price>
-    <title>2-bedroom penthouse</title>
-    <description>the Project is a boutique collection of modern, spacious two-bedroom apartments and penthouses in the heart of the Drosia area of Larnaca — moments from a wealth of amenities and the city centre. 
-The design emphasises large, open living spaces and generous verandas, while penthouse owners enjoy their own private 50 m² roof gardens. C
-lean architectural lines and a refined, minimalist aesthetic define this elegant, human-scale development — an excellent choice for comfortable central-Larnaca living and for investment.
-Project Status &amp; Delivery
-Status: Under construction (skeleton / brickwork stage)
-Expected completion: approx. Q1–Q2 2027
-Prime Location — Drosia, Larnaca
-•	In the heart of Drosia, close to Larnaca city centre
-•	Next to Metropolis Mall Larnaca
-•	Close to Radisson Blu and the New Marina of Larnaca
-•	Finikoudes tourist area and public beach ~1 km
-•	Larnaca Medieval Castle ~1 km; Mackenzie area and Larnaca Salt Lake nearby
-•	Quick access to the Nicosia and Limassol highways
-•	Short drive to Larnaca International Airport
-Apartments &amp; Layout
-A boutique building of 8 two-bedroom homes across four floors, including top-floor penthouses with private roof gardens.
-•	Two-bedroom apartments — 84.6 m² internal + 23.3 m² verandas (≈ 130.4 m² total)
-•	Two-bedroom penthouses — 84.6 m² internal + 23.3 m² verandas + 50 m² private roof garden (≈ 191.9 m² total)
-Each apartment includes a covered parking space (penthouses: two) and a storage room.
-Amenities &amp; Features
-•	Spacious covered verandas to every apartment
-•	Private 50 m² roof gardens (penthouses)
-•	Covered parking and individual storage rooms
-•	Landscaped grounds
-•	Solar water-heating system
-•	Video intercom
-•	6-person lift with disabled access
-•	Prime central-Larnaca location
-Technical Specifications
-Framework: Earthquake-resistant reinforced concrete to Euro Codes, with post-tension slab system.
-Walls &amp; insulation: Hollow clay thermal bricks with external thermal polystyrene; internal plaster with spatula finish and emulsion paint.
-Floors: Porcelain/ceramic tiles in living, dining, kitchen, bedrooms and verandas; granite/marble to lobby and stairs.
-Aluminium works: Double-glazed thermal aluminium (Muskita or equivalent) with solar-energy glass.
-Kitchen &amp; wardrobes: Melamine kitchen units with gola design and porcelain worktops; built-in wardrobes with soft-close mechanisms.
-Water &amp; heating: Solar-panel water heating at roof level; 1,000-litre tank with pressure system per apartment.
-Electrical: European fixtures; colour video intercom; A/C provisions to all bedrooms and living areas.
-Lift &amp; parking: 6-person lift with disabled access; stamped reinforced-concrete parking with automatic sectional door.
-Payment Plan
-•	5% — Reservation
-•	30% — On signing of the sales contract
-•	10% — On completion of excavation
-•	10% — On completion of the first-floor slab
-•	10% — On completion of the second-floor slab
-•	10% — On completion of all framework
-•	10% — On completion of brickwork for the apartment
-•	10% — On completion of tiling for the apartment
-•	5% — On delivery of the apartment
-Featured Apartment — Last Available Unit (project almost sold out)
-Only one apartment remains available at Serenity Residence — the top-floor penthouse. With seven of the eight homes already taken, this is the final opportunity in a fast-selling development, and a standout home with a private 50 m² roof garden.
-Apartment: 401 (Fourth Floor — Penthouse)
-Layout: 2 bedrooms, 2 bathrooms, 2 parking spaces, storage room
-Covered internal area: 84.6 m²
-Covered verandas: 23.3 m²
-Private roof garden: 50 m²
-Total area: 191.9 m²
-Price: €335,000 + 5% VAT (≈ €351,750 total)
-Expected completion: approx. Q1–Q2 2027
-Availability: Available (last remaining unit)</description>
+    <title>2 bedroom Penthouse in Drosia</title>
+    <description>An exclusive 2-bedroom penthouse in Drosia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Penthouse, 2-bedroom, 2 bathrooms
+- Covered area approx. 192 m²
+- Covered parking
+- Unfurnished
+- Location: Drosia, Cyprus
+- Currently under construction
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -800,60 +769,28 @@ Availability: Available (last remaining unit)</description>
     <rubric>3528</rubric>
     <district>5503</district>
     <price>181125.00</price>
-    <title>1-bedroom apartment</title>
-    <description>Project is a contemporary residential development in the sought-after Livadia coastal area of Larnaca — just 900 m from the sea and only 800 m from the landmark Land of Tomorrow, a major seafront regeneration by the Petrolina Group and architector Foster + Partners. Spread across four blocks (A–D), Lotus offers 1, 2 and 3-bedroom apartments and penthouses with generous verandas and roof gardens. Residents enjoy resort-style shared amenities — a large communal swimming pool, a gym, a sauna and a landscaped children&apos;s garden — making it both an exceptional home and a high-potential investment as the coastal district is transformed.
-Project Status &amp; Delivery
-Status: Ready to start — planning permit approved
-Expected completion: approx. Q3 2028
-Prime Location — Livadia Coastal, Larnaca
-•	Approximately 900 m from the sea
-•	Only 800 m from the Land of Tomorrow seafront regeneration
-•	Fast-developing coastal district with strong capital-appreciation potential
-•	Close to Larnaca city amenities, beaches and the New Marina
-•	Short drive to Larnaca International Airport
+    <title>1 bedroom Apartment in Livadia</title>
+    <description>An exclusive 1-bedroom apartment in Livadia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Every apartment includes a private covered parking space and a storage/common allocation.
-Amenities &amp; Facilities
-•	Large communal swimming pool with WC, changing rooms and shower
-•	Fitness gym
-•	Sauna
-•	Landscaped children&apos;s garden
-•	Private roof gardens (penthouses)
-•	Covered parking (1 space per apartment)
-•	6-person lift with disabled access
-•	Solar water-heating system
-•	Video intercom
-Technical Specifications
-Framework: Earthquake-resistant reinforced concrete to Euro Codes, with post-tension slab system.
-Walls &amp; insulation: 330 mm hollow clay thermal bricks with 80 mm thermal polystyrene on beams and columns; internal plaster with spatula finish and emulsion paint.
-Floors: Porcelain/ceramic tiles in living, dining, kitchen, bedrooms and verandas; granite/marble to lobby and stairs.
-Aluminium works: Dark-grey (Futura) double-glazed thermal aluminium (Muskita or equivalent) with solar-energy glass.
-Kitchen &amp; wardrobes: Melamine kitchen units with gola design and porcelain worktops; built-in wardrobes with soft-close mechanisms.
-Water &amp; heating: Solar-panel water heating at roof level; 1,000-litre tank with pressure system per apartment.
-Electrical: European fixtures; colour video intercom; A/C provisions to all bedrooms and living areas.
-Lift &amp; parking: 6-person lift with disabled access; stamped reinforced-concrete parking with automatic sectional door.
-Sustainability: Thermal insulation to latest Cyprus regulations (8 cm polystyrene on columns and beams); waterproofing to roof, balconies and ground floor.
+Key features:
+- Apartment, 1-bedroom, 1 bathrooms
+- Covered area approx. 79 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Livadia, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-Payment Plan
-•	5% — Reservation
-•	30% — On signing of the sales contract
-•	10% — On completion of excavation
-•	10% — On completion of the first-floor slab
-•	10% — On completion of the second-floor slab
-•	10% — On completion of all framework
-•	10% — On completion of brickwork for the apartment
-•	10% — On completion of tiling for the apartment
-•	5% — On delivery of the apartment
-Featured Apartment — Best Value &amp; Most Liquid Available Unit
-Across all four blocks, Unit C-103 is the most affordable available apartment and offers the best value per m². As an entry-level one-bedroom home with a private parking space, it has the widest buyer and rental appeal — the most liquid unit currently on the market.
-Apartment: C-103 (Block C, First Floor)
-Layout: 1 bedroom, 1 bathroom, 1 parking space
-Covered internal area: 50.8 m²
-Covered veranda: 10 m²
-Total area (incl. common &amp; parking): 78.5 m²
-Price: €172,500 + 5% VAT (≈ €181,125 total)
-Price per m²: ≈ €2,197 / m²
-Expected completion: approx. Q3 2028</description>
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -899,62 +836,28 @@ Expected completion: approx. Q3 2028</description>
     <rubric>3528</rubric>
     <district>5503</district>
     <price>204750.00</price>
-    <title>1-bedroom apartment</title>
-    <description>A project in the Livadia area, is an elegant and contemporary residential development in one of Larnaca&apos;s most upcoming neighbourhoods. Located just 200 m from the sea and adjacent to the Land of Tomorrow project — a transformative development that will redefine the coastal promenade towards Livadia — Riviera Residence offers an exceptional living experience in a prime seaside location. 
-The project consists of 1, 2 and 3-bedroom apartments and luxurious penthouses, all featuring generous verandas and thoughtfully designed layouts that maximise comfort, functionality and natural light. Residents enjoy a beautifully landscaped communal garden and swimming pool, while the exclusive penthouses elevate the lifestyle further with private roof gardens, individual swimming pools and jacuzzis, plus stunning panoramic views of the Mediterranean Sea.
+    <title>1 bedroom Apartment in Livadia</title>
+    <description>An exclusive 1-bedroom apartment in Livadia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Prime Location — Livadia, Larnaca
-•	Approximately 200 m from the sea
-•	Adjacent to the Land of Tomorrow coastal development
-•	American University of Cyprus (AUCY) nearby
-•	Close to Radisson Blu Hotel and the New Marina of Larnaca
-•	Metropolis Mall Larnaca, Finikoudes and Mackenzie beaches within easy reach
-•	Short drive to Larnaca International Airport
-Every apartment includes a private covered parking space and a storage/common allocation.
-Amenities &amp; Facilities
-•	Landscaped communal garden
-•	Communal swimming pool
-•	Fitness gym
-•	Private roof gardens with individual pools and jacuzzis (penthouses)
-•	Panoramic Mediterranean sea views
-•	Covered parking (1 space per apartment)
-•	6-person lift with disabled access
-•	Solar water-heating system
-•	Video intercom
-•	Photovoltaic panel system (subject to availability)
-Technical Specifications
-Framework: Earthquake-resistant reinforced concrete to Euro Codes, with post-tension slab system.
-Walls &amp; insulation: 250 mm hollow clay thermal bricks with 80 mm external thermal polystyrene; internal plaster with spatula finish and emulsion paint; Sandtex-type paint externally.
-Ceilings: False ceilings throughout with spatula finish, integrated spotlights and LED lighting.
-Floors: Porcelain tiles in living, dining, kitchen, bedrooms and verandas; granite/marble to entrance lobby and stairs.
-Aluminium works: Double-glazed thermal aluminium (Muskita or equivalent) with solar-energy glass; provision for mosquito nets.
-Kitchen &amp; wardrobes: Melamine kitchen units with gola design and porcelain worktops; built-in melamine wardrobes with soft-close mechanisms.
-Water &amp; heating: Solar-panel water heating at roof level; 1,000-litre tank with water-pressure system per apartment.
-Electrical: European fixtures/sockets; colour video intercom in the lobby; pre-wired for cable TV and telephone; A/C pipework provisions to all bedrooms and living areas.
-Lift &amp; parking: 6-person lift with disabled-access dimensions; stamped reinforced-concrete parking with automatic sectional door.
-Sustainability: Thermal insulation to latest Cyprus regulations (8 cm polystyrene on columns and beams); photovoltaic panel system subject to availability.
+Key features:
+- Apartment, 1-bedroom, 1 bathrooms
+- Covered area approx. 83 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Livadia, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-Payment Plan
-•	5% — Reservation
-•	30% — Down payment on signing of the sales contract
-•	10% — On completion of excavation
-•	10% — On completion of the first-floor slab
-•	10% — On completion of the second-floor slab
-•	10% — On completion of all framework
-•	10% — On completion of brickwork for the apartment
-•	10% — On completion of tiling for the apartment
-•	5% — On delivery of the apartment
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-Featured Apartment — Best Value &amp; Most Liquid Available Unit
-Among the apartments currently available, Unit A103 offers the lowest price and the best value per m². As an entry-level one-bedroom home with a private parking space, it appeals to the widest pool of buyers and investors — the most liquid unit currently on the market.
-Apartment: A103 (Block A, First Floor)
-Layout: 1 bedroom, 1 bathroom, 1 parking space
-Covered internal area: 51.6 m²
-Covered veranda: 13 m²
-Total area (incl. common &amp; parking): 83.1 m²
-Price: €195,000 + 5% VAT (≈ €204,750 total)
-Price per m²: ≈ €2,347 / m²
-Availability: Available</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -994,58 +897,28 @@ Availability: Available</description>
     <rubric>3528</rubric>
     <district>5588</district>
     <price>235000.00</price>
-    <title>1-bedroom apartment</title>
-    <description>Project is a boutique residential development set in the Geroskipou Hills of Paphos — European build quality with a Mediterranean soul. 
-Contemporary architecture, natural materials and spacious verandas frame open views of the sea and the city. 
-Residents enjoy premium shared amenities, including a heated indoor pool, a private gym and a sauna, while communal rooftop terraces with outdoor kitchens and lounge areas make the most of the elevated setting. With 3-metre ceiling heights and generous glazing, every apartment feels bright, open and timeless — a home made for real Mediterranean living and a strong investment.
-Prime Location — Geroskipou Hills
-•	5 minutes to the beach and shopping streets
-•	10 minutes to the city centre and Paphos harbour
-•	12 minutes to international and local schools
-•	15 minutes to Paphos International Airport
+    <title>1 bedroom Apartment in Geroskipou</title>
+    <description>An exclusive 1-bedroom apartment in Geroskipou, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Amenities &amp; Facilities
-•	Heated indoor pool
-•	Private gym
-•	Sauna
-•	Communal roof gardens / terraces with outdoor kitchen and lounge areas
-•	Allocated covered parking
-•	Individual storage rooms
-•	3-metre ceiling heights and false ceilings
-•	Split A/C in bedrooms and concealed A/C in the living room
-•	Electric shutters in all bedrooms
-•	Sea and city views
-•	Lift (min. 6 persons)
-Included in the Price
-•	False ceiling
-•	3-metre ceiling height
-•	Split A/C in the bedrooms
-•	Concealed A/C unit in the living room
-•	Electric shutters in the bedrooms
-Technical Specifications
-Structure: Reinforced concrete frame (footings, columns, beams, slabs, roof, external walls) compliant with the Cyprus and EU Anti-Seismic Code, supervised by the civil engineer at every stage.
-External walls: 250 mm bricks with an 8 cm polystyrene thermal façade system; internal walls of 100 mm bricks with concealed services.
-Internal finishes: Walls: 3 coats of plaster, 2 coats of spatula and 3 coats of white emulsion. Floors: quality floor tiles; bathrooms in ceramic tiles to floors and walls.
-Thermal insulation &amp; waterproofing: 8 cm extruded polystyrene in all external walls; roof waterproofing with 5 cm extruded polystyrene, a 10 cm concrete layer and two layers of Derbigum membrane; balcony waterproofing with Thoroseal FX110 or Derbigum.
-Doors &amp; windows: Aluminium sliding doors and windows with thermal break (Rabel 50 / Rabel 720 or equivalent); electric shutters in all bedrooms; front door with multi-point security lock.
-Plumbing: Central pressurised water system with individual storage tank and pressure system; provision for a water softener; hot water via an electric heat-pump.
-Electrical &amp; mechanical: Split A/C in all bedrooms and the living/dining/kitchen area; internet cabling provision; sensor lighting in parking; controlled intercom/camera at the building entrance.
-Kitchen &amp; carpentry: Laminate or MDF kitchen units (gloss or matte); artificial-granite worktop; stainless-steel sink and mixer; built-in wardrobes.
-Lift &amp; security: Lift from a reputable manufacturer (min. 6 persons); gated project with intercom at the main entrance and electric gates for car access; fire-resistant building, staircase and front doors.
-External works: Connection to a central biological treatment plant or municipal drainage per local authority requirements.
-Status: Building permit: Pending. 
+Key features:
+- Apartment, 1-bedroom, 1 bathrooms
+- Covered area approx. 64 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Geroskipou, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-Featured Apartment — Best Value &amp; Most Liquid Available Unit
-Among the apartments still available, Unit 103 is the most affordable and the largest of the remaining one-bedroom homes. Its low entry price and strong value give it the widest buyer appeal — currently the most liquid option in the development.
-Apartment: No. 103 (1st level)
-Layout: 1 bedroom, 1 bathroom
-Internal covered area: 50 m²
-Covered veranda: 10 m²
-Storage room: 3.3 m²
-Total covered area: 63.3 m²
-Price: €235,000 + VAT
-Price per m²: ≈ €3,712 / m²
-Included: heated indoor pool, private gym &amp; sauna access, communal roof terraces, covered parking, storage, 3 m ceilings, split A/C in bedroom, concealed A/C in living room, electric shutters</description>
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1088,54 +961,28 @@ Included: heated indoor pool, private gym &amp; sauna access, communal roof terr
     <rubric>3528</rubric>
     <district>5713</district>
     <price>210000.00</price>
-    <title>1-bedroom apartment</title>
-    <description>Project is a resort-style residential complex in Paphos, offering elegant homes from studios to 3-bedroom apartments across six residential buildings (A–F), just minutes from the beach and Paphos city centre. 
-The complex surrounds a lush public park and delivers premium amenities at its club house — including a swimming pool, gym, yoga studio, sauna with ice bath, café and a zen roof garden. 
+    <title>1 bedroom Apartment in Paphos - Kato Paphos</title>
+    <description>An exclusive 1-bedroom apartment in Paphos - Kato Paphos, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Prime Location
-•	Neon Mall — 2 minutes
-•	Neapolis Smart Eco City — 3 minutes
-•	Paphos Centre — 5 minutes
-•	Highway to Limassol — 5 minutes
-•	Cabana Beach — 7 minutes
-•	Lumio International School — 7 minutes
-•	Kings Mall — 7 minutes
-•	Paphos International Airport — 15 minutes
+Key features:
+- Apartment, 1-bedroom, 1 bathrooms
+- Covered area approx. 67 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Paphos - Kato Paphos, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-Amenities &amp; Facilities
-•	Resort-style complex of six residential buildings (A–F)
-•	Lush public park with playground and walking paths
-•	Communal swimming pool (9 × 16 metres)
-•	Club house: gym, yoga studio, sauna &amp; ice bath, café
-•	Zen roof garden
-•	Penthouses with private roof gardens
-•	Elegant lobbies
-•	Allocated covered parking
-•	Allocated storage rooms
-•	Air conditioning included
-•	Electric shutters in bedrooms included
-•	A+ energy-efficiency rating
-Technical Specifications:
-Structure: Reinforced concrete frame (footings, columns, beams, slabs, roof, external walls) compliant with the Cyprus and EU Anti-Seismic Code.
-External walls: 250 mm bricks with an 8 cm polystyrene thermal façade system; internal walls of 100 mm bricks with concealed services.
-Internal finishes: Plaster, spatula and white emulsion to walls; quality floor tiles; ceramic tiles to bathroom floors and walls.
-Insulation &amp; waterproofing: 8 cm extruded polystyrene to external walls; multi-layer roof waterproofing with concrete protective layer.
-Doors &amp; windows: Aluminium sliding doors and windows with thermal break (Rabel 50 / 720 or equivalent); electric shutters in bedrooms; multi-point security front door.
-Electrical &amp; mechanical: Split A/C in bedrooms and living/dining/kitchen; internet cabling provision; controlled intercom/camera at building entrances.
-Kitchen &amp; carpentry: Laminate or MDF kitchen units; artificial-granite worktop; stainless-steel sink and mixer; built-in wardrobes.
-Lift &amp; security: Lift from a reputable manufacturer; gated complex with intercom and electric gates.
-Status: Building permit: Issued. Delivery: Q1 2028 (Blocks A &amp; B) / Q3 2028 (Blocks C &amp; D). Subject to VAT.
-Featured Apartment — Best Value &amp; Most Liquid Available Unit
-Apartment: D-102 (Block D, 1st floor)
-Layout: 1 bedroom, 1 bathroom
-Internal covered area: 52 m²
-Covered veranda: 13 m²
-Storage room: 2 m²
-Total covered area: 67 m²
-Price: €210,000 + VAT
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-Delivery: Q3 2028
-Included: A/C, electric shutters in bedroom, allocated covered parking, storage room, and full access to the club house (pool, gym, yoga studio, sauna &amp; ice bath, café) and public park</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1171,56 +1018,28 @@ Included: A/C, electric shutters in bedroom, allocated covered parking, storage 
     <rubric>3528</rubric>
     <district>5012</district>
     <price>270000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>Project is a modern residential complex in Paphos, comprising two blocks (Block A and Block B) with one- and two-bedroom apartments. 
-Its contemporary architecture combines clean, minimalist design, natural materials and generous glazing. 
-The gated, landscaped grounds feature a communal swimming pool, seating areas, a children&apos;s playground and green landscaping, while communal roof gardens with lounge areas and pergolas crown the buildings. 
-With a Class A energy-efficiency rating and modern engineering systems, project is an excellent choice both for comfortable living and for investment.
-Prime Location
-•	Paphos Old Town — 6 minutes
-•	Geroskipou Beach — 7 minutes
-•	Kings Avenue Mall — 10 minutes
-•	Paphos Harbour — 10 minutes
-•	Paphos International Airport — 15 minutes
+    <title>2 bedroom Apartment in Kissonerga</title>
+    <description>An exclusive 2-bedroom apartment in Kissonerga, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Amenities &amp; Facilities
-•	Gated car entrance with electric gates
-•	Allocated covered parking and guest spaces
-•	Individual storage rooms
-•	Communal swimming pool with changing rooms
-•	Communal roof gardens / terraces with lounge areas and pergolas
-•	Communal children&apos;s playground
-•	Lift (min. 6 persons, reputable manufacturer)
-•	Air conditioning (split systems) in every room
-•	Solar water-heating system
-•	Electric shutters in all bedrooms
-•	Video intercom system
-•	Energy efficiency: Class A
-•	Provisions for an electric-car charging station
-Technical Specifications
-Structure: Reinforced concrete frame (footings, columns, beams, slabs, roof and external walls) compliant with the Cyprus and EU Anti-Seismic Code, supervised by the civil engineer at every construction stage.
-External walls: 250 mm bricks with an 8 cm polystyrene thermal façade system; internal walls of 100 mm bricks with concealed services.
-Internal finishes: Walls: 3 coats of plaster, 2 coats of spatula and 3 coats of white emulsion. Floors: quality floor tiles; bathrooms finished with ceramic tiles to floors and walls.
-Thermal insulation &amp; waterproofing: 8 cm extruded polystyrene in all external walls; roof waterproofing with 5 cm extruded polystyrene, special adhesive and a 10 cm concrete protective/sloping layer.
-Doors &amp; windows: Aluminium sliding doors and windows with thermal break (Rabel 50 / Rabel 720 or equivalent); electric shutters in all bedrooms; front door with multi-point security lock.
-Electrical &amp; mechanical: Split A/C in all bedrooms and in the living/dining/kitchen area; internet cabling provision; sensor lighting in the parking area; controlled intercom/camera system at the building entrance.
-Kitchen &amp; carpentry: Laminate or MDF kitchen units (gloss or matte finish); artificial-granite worktop; stainless-steel sink and mixer; built-in wardrobes.
-Security &amp; fire protection: Gated project with intercom at the main entrance and electric gates for car access; fire-resistant building, staircase and front doors.
-Other: Communal swimming pool with modern tiles and changing rooms; boundary and retaining walls in concrete with white plaster.
-Delivery: October 2026. The project is subject to VAT.
-Featured Apartment — Best Value &amp; Most Liquid Available Unit
-Unit B102 offers the lowest entry price and the best price per m², giving it the widest buyer appeal — currently the most liquid option in the development.
-Apartment: B102 (Block B, 1st floor)
-Layout: 2 bedrooms, 2 bathrooms
-Internal covered area: 78.5 m²
-Covered veranda: 10.5 m²
-Storage room: 1.4 m²
-Total covered area: 90.4 m²
-Price: €270,000 + VAT
-Price per m²: ≈ €2,987 / m²
-Delivery: October 2026
-Optional furniture &amp; appliances package: €19,000 + VAT
-Included: communal pool, playground, roof gardens, covered parking, storage room, A/C in every room, electric shutters, solar water heating, video intercom, EV-charging provision</description>
+Key features:
+- Apartment, 2-bedroom, 2 bathrooms
+- Covered area approx. 91 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Kissonerga, Cyprus
+- Currently under construction
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1254,27 +1073,27 @@ Included: communal pool, playground, roof gardens, covered parking, storage room
     <rubric>678</rubric>
     <district>5372</district>
     <price>1800000.00</price>
-    <title>4-bedroom detached house</title>
-    <description>🏡 Luxury 4-Bedroom Villa for Sale in Peyia / no vat
+    <title>4 bedroom Detached house in Pegeia with private pool</title>
+    <description>An exclusive 4-bedroom detached house in Pegeia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Experience luxury living in one of the most desirable areas of Peyia. This stunning resale villa offers a perfect combination of elegance, privacy, and breathtaking surroundings.
+Key features:
+- Detached house, 4-bedroom, 4 bathrooms
+- Covered area approx. 265 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Balcony
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Pegeia, Cyprus
+- Resale
+- Energy efficiency: A
 
-✨ Property Features:
-• 4 Spacious Bedrooms
-• Bright Open-Plan Living &amp; Dining Areas
-• Modern Fully Equipped Kitchen
-• High-Quality Finishes Throughout
-• Private Swimming Pool
-• Beautiful Landscaped Garden
-• Large Outdoor Terraces &amp; Entertainment Areas
-• Private Parking
-• Peaceful and Prestigious Location
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🌅 Enjoy spectacular views, complete privacy, and a relaxed Mediterranean lifestyle, while remaining just a short drive from beaches, restaurants, shops, and all amenities.
-
-Whether as a permanent residence, holiday home, or investment opportunity, this exceptional villa represents a rare opportunity in the Peyia property market.
-
-📞 Contact us today for more information or to arrange a private viewing.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1304,23 +1123,29 @@ Whether as a permanent residence, holiday home, or investment opportunity, this 
     <rubric>678</rubric>
     <district>5588</district>
     <price>1470000.00</price>
-    <title>3-bedroom villa</title>
-    <description>🔥 Unique Opportunity – Prime Location in Geroskipou, Paphos
+    <title>3 bedroom Villa in Geroskipou with private pool</title>
+    <description>An exclusive 3-bedroom villa in Geroskipou, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Located in one of the most up-and-coming coastal areas, this property offers the perfect blend of lifestyle and investment potential.
+Key features:
+- Villa, 3-bedroom
+- Covered area approx. 190 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Alarm
+- Fireplace
+- Balcony
+- Playroom
+- Attic / loft
+- Storage room
+- Location: Geroskipou, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-📍 Top Location Highlights:
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🌊 Beachfront access – just steps from Blue Flag beaches &amp; restaurants
-🏙 Paphos Center – only 7 minutes
-✈️ Paphos International Airport – 10 minutes drive
-🎓 Lumio Private School – 2 minutes
-⛳ Elea Golf Club – 3 minutes
-🏫 Neapolis University – 5 minutes
-
-✨ Situated in vibrant Geroskipou – a fast-growing area combining Mediterranean charm with modern living.
-
-💥 Rare find in such a prime location – ideal for living or investment!</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1352,62 +1177,30 @@ Located in one of the most up-and-coming coastal areas, this property offers the
     <rubric>678</rubric>
     <district>5459</district>
     <price>1685000.00</price>
-    <title>4-bedroom villa</title>
-    <description>Luxury Villa for Sale in Paniotis, Germasogeia
-An exclusive residential development of only two premium four-bedroom semi-detached villas, located in the prestigious Paniotis area of Germasogeia, Limassol.
+    <title>4 bedroom Villa in Germasogeia with private pool</title>
+    <description>An exclusive 4-bedroom villa in Germasogeia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Each villa is arranged across five architecturally distinct levels, combining privacy, functionality, natural light and panoramic views of the Mediterranean Sea and Limassol skyline.
+Key features:
+- Villa, 4-bedroom, 4 bathrooms
+- Covered area approx. 558 m²
+- Plot approx. 385 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Alarm
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Germasogeia, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-✨ Development Highlights:
-• Only two exclusive villas
-• Five-level contemporary design
-• Panoramic sea and city views
-• Private lift and internal staircase
-• Private swimming pool and landscaped garden
-• Private rooftop garden with jacuzzi and barbecue provisions
-• Spacious indoor and outdoor living areas
-• Energy-efficiency category A
-• Premium architectural design and high-quality finishes
-• Smart-home control system
-• Underfloor heating
-• VRV air-conditioning system
-• Photovoltaic panels
-• Provision for electric vehicle charging
-• Two covered parking spaces
-📍 Location — Paniotis, Germasogeia
-The villas are located in a quiet and affluent residential neighbourhood with convenient access to the highway, beachfront, international schools and everyday amenities.
-• Shops and local amenities — approximately 3 minutes
-• Cafés and restaurants — approximately 3 minutes
-• International schools — approximately 5 minutes
-• Medical centres — approximately 5 minutes
-• Limassol seafront — approximately 5 minutes
-• Shopping districts — approximately 10 minutes
-• Airports — approximately 45 minutes
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-Five Levels of Private Living
-Level 1 — Recreation and Guest Area
-Guest or staff suite, utility areas, private swimming pool, terrace and garden.
-Level 2 — Entrance and Parking
-Entrance foyer, private lift access, covered parking and direct connection to the garden.
-Level 3 — Private Bedroom Level
-Three en-suite bedrooms, including a master bedroom with a private veranda and sea view.
-Level 4 — Main Living Level
-Open-plan kitchen, dining and living areas, guest toilet, fireplace and spacious verandas.
-Level 5 — Rooftop Living
-
-Private roof garden with sea views, guest bathroom and provisions for a jacuzzi, barbecue area and pergola.
-
-Available Four-Bedroom Villa
-💶 Price: €1,685,000 + VAT
-🏡 Villa Features:
-🛏 4 bedrooms, all with en-suite bathrooms
-🛁 4 en-suite bathrooms and 3 guest toilets
-🏠 Internal area: 377 m²
-🌿 Covered verandas: 102 m²
-🌇 Private roof garden: 79 m²
-📐 Plot size: 385 m²
-🏊 Private swimming pool: 7.8 × 3.6 m
-🚗 Two covered parking spaces</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1449,60 +1242,26 @@ Available Four-Bedroom Villa
     <rubric>3528</rubric>
     <district>5207</district>
     <price>258000.00</price>
-    <title>1-bedroom apartment</title>
-    <description>Emerald Park Residences — Modern Apartments in Central Limassol
+    <title>1 bedroom Apartment in Agios Athanasios</title>
+    <description>An exclusive 1-bedroom apartment in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Emerald Park Residences is a contemporary residential development consisting of two apartment buildings, located on the border of Agios Athanasios and Mesa Geitonia.
+Key features:
+- Apartment, 1-bedroom, 1 bathrooms
+- Covered area approx. 64 m²
+- Garden
+- Alarm
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Agios Athanasios, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-The project offers a quiet and secure residential environment while remaining close to Limassol city centre, the highway, commercial districts, shops, restaurants and everyday amenities.
- Its central location makes it suitable for both permanent residence and investment.
-🌿 Development Highlights:
-• Private landscaped park of approximately 520 m²
-• Children’s playground
-• Energy-efficiency category A
-• Photovoltaic panels for common energy consumption
-• Provision for electric vehicle charging for every apartment
-• Solar water-heating system
-• Double-glazed windows with thermally insulated aluminium frames
-• Thermal insulation across the building façades and roofs
-• Keyless residents’ entrance
-• Lift access
-• Fire-detection system in the common areas
-• Covered parking and private storage rooms
-The development includes one-, two- and three-bedroom apartments, as well as exclusive penthouses with private rooftop gardens.
-✨ Apartment Specifications:
-• Contemporary open-plan layouts
-• High-quality porcelain and ceramic finishes
-• Parquet flooring in the bedrooms
-• High-quality sanitary ware
-• Locally manufactured or Italian kitchens
-• Security entrance doors
-• Built-in wardrobes
-• Synthetic-granite kitchen worktops
-• Air-conditioning provisions
-• Optional underfloor heating and additional premium upgrades
-The apartments are constructed to high industry standards, with buyers able to select additional comfort and finishing upgrades.
-📍 Location
-Situated between Agios Athanasios and Mesa Geitonia, the project provides quick access to:
-• Limassol city centre
-• The motorway
-• Spyrou Kyprianou Avenue
-• Business and commercial districts
-• Shops, restaurants and entertainment
-• Schools and essential services
-Available 1-Bedroom Apartment — Unit 101, Block A
-A highly liquid and competitively priced property, suitable for personal use, long-term rental or investment.
-💶 Price: €258,100 + VAT
-🏠 Apartment Features:
-🛏 1 bedroom
-🛁 1 bathroom with shower
-🏢 1st floor
-📐 Internal area: 53.20 m²
-🌿 Covered veranda: 10 m²
-📐 Total covered area: 63.20 m²
-🍽 Open-plan kitchen, dining and living area
-📦 Private storage room
-🚗 One covered parking space</description>
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1545,59 +1304,28 @@ A highly liquid and competitively priced property, suitable for personal use, lo
     <rubric>3528</rubric>
     <district>5207</district>
     <price>335000.00</price>
-    <title>1-bedroom apartment</title>
-    <description>Luxury Apartments for Sale 
-The SKY Premier Residences is a new luxury development located on an elevated hillside in the prestigious Agia Fyla area of Limassol, offering panoramic views of the Mediterranean Sea, the city skyline and the surrounding mountains.
-The project combines contemporary architecture, privacy and resort-style facilities within a landscaped residential environment. 
-It is situated approximately 3 minutes from the highway, with convenient access to supermarkets, pharmacies, international schools and Limassol city centre.
-🌿 Development Highlights:
-• Outdoor infinity swimming pool with panoramic sea and city views
-• Fully equipped gym with panoramic views
-• SPA area with sauna, hammam and massage room
-• Reception and residents’ lobby
-• Children’s play area
-• Mediterranean landscaped gardens
-• Two-level underground parking
-• Guest parking
-• Private storage room for each apartment
-• Provisions for electric vehicle charging
-• Two accessible lifts
-• Security camera system
+    <title>1 bedroom Apartment in Agios Athanasios</title>
+    <description>An exclusive 1-bedroom apartment in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-The development consists of 26 apartments, one private villa and three exclusive penthouses. 
-Available property types include one-bedroom and two-bedroom apartments, penthouses and a villa with a private garden and swimming pool.
-✨ Premium Specifications:
-• 3-metre ceiling height
-• Panoramic double-glazed windows
-• Premium entrance doors
-• High-quality ceramic finishes
-• Parquet flooring in living areas and bedrooms
-• Built-in kitchens and cabinetry
-• Independent underfloor heating
-• VRV air-conditioning system in all rooms
-• Basic Smart Home system
-• Automated lighting and electric curtains
-• Video surveillance at the gated entrances
-📍 Location: Agia Fyla, Limassol
-The development provides quick access to the highway and is conveniently positioned near leading international schools:
-• The Grammar School — approximately 9 minutes
-• Heritage Private School — approximately 12 minutes
-• The Island Private School — approximately 12 minutes
-• Pascal School — approximately 13 minutes
-• Limassol Marina — approximately 20 minutes
-• Limassol city centre and Molos — approximately 20–22 minutes
-🔨 Completion: March 2027
-Available 1-Bedroom Apartment — Unit 102
-An excellent option for personal residence, long-term rental or investment in one of Limassol’s most prestigious new developments.
-💶 Price: €335,000
-🏠 Apartment Features:
-🛏 1 bedroom
-🏢 Located on the 1st floor
-📐 Total area: 74.25 m²
-🏠 Internal covered area: 51.40 m²
-🌿 Covered veranda: 16.70 m²
-📦 Private storage room: 6.15 m²
-🚗 One private parking space — P17</description>
+Key features:
+- Apartment, 1-bedroom, 1 bathrooms
+- Covered area approx. 75 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Agios Athanasios, Cyprus
+- Currently under construction
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1633,22 +1361,27 @@ An excellent option for personal residence, long-term rental or investment in on
     <rubric>3529</rubric>
     <district>5647</district>
     <price>7500.00</price>
-    <title>1-bedroom apartment</title>
-    <description>💶 Rent: €7,500 per month + 2 security deposits
-🏡 Property Features:
-🛏 1 bedroom
-🛁 2 bathrooms
-📐 Total area: 107 m²
-🛋 Fully furnished
-❄️ Air conditioning in all rooms
-🚗 Covered parking and storage room
-🐾 Pets subject to approval
-🏊 Indoor and outdoor swimming pools
-💆 Access to the SPA
-🏋️ Fitness centre and yoga studio
-🎬 Private cinema
-🔐 Gated residential complex
-🧸 Children’s play area</description>
+    <title>1 bedroom Apartment in Mouttagiaka</title>
+    <description>An exclusive 1-bedroom apartment in Mouttagiaka, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Apartment, 1-bedroom, 2 bathrooms
+- Covered area approx. 107 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Mouttagiaka, Cyprus
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1686,24 +1419,27 @@ An excellent option for personal residence, long-term rental or investment in on
     <rubric>3529</rubric>
     <district>5672</district>
     <price>4500.00</price>
-    <title>3-bedroom apartment</title>
-    <description>Sunset Gardens Limassol
-💶 Rent: €4,500 per month + 2 security deposits
-Common expenses are included.
-🏡 Property Features:
-🛏 3 bedrooms
-🛁 3 bathrooms
-📐 Total area: 147 m²
-🛋 Fully furnished
-❄️ Air conditioning in all rooms
-🚗 Covered parking and storage room
-🐾 Pets allowed
-🏠 Ground-floor apartment
-🏊 Communal swimming pool
-🔐 Gated residential complex
-🏋️ Gym and sports facilities
-🧸 Children’s playground
-🛒 On-site facilities, including a mini market and café</description>
+    <title>3 bedroom Apartment in Tserkez Tsiftlik</title>
+    <description>An exclusive 3-bedroom apartment in Tserkez Tsiftlik, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Apartment, 3-bedroom, 3 bathrooms
+- Covered area approx. 147 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Tserkez Tsiftlik, Cyprus
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1733,19 +1469,25 @@ Common expenses are included.
     <rubric>3528</rubric>
     <district>5693</district>
     <price>480000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>💶 Price: €480,000
-A beautiful two-bedroom apartment located just 300 metres from the sea in the highly sought-after Neapolis area of Limassol.
-The apartment is fully furnished and ready for comfortable living. It is an excellent choice for permanent residence, holidays, or a profitable investment.
-🏡 Property Features:
-🛏 2 bedrooms
-🛁 2 bathrooms
-🌊 Only 300 metres from the sea
-📜 Title deed available
-🛋 Fully furnished
-🚗 Covered parking
-🔨 Year of construction: 2015
-📐 Total area: 96 m²</description>
+    <title>2 bedroom Apartment in Limassol - Neapolis</title>
+    <description>An exclusive 2-bedroom apartment in Limassol - Neapolis, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Apartment, 2-bedroom, 2 bathrooms
+- Covered area approx. 96 m²
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Limassol - Neapolis, Cyprus
+- Resale
+- Energy efficiency: B+
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1782,31 +1524,26 @@ The apartment is fully furnished and ready for comfortable living. It is an exce
     <rubric>678</rubric>
     <district>5207</district>
     <price>525000.00</price>
-    <title>2-bedroom semi-detached</title>
-    <description>A townhouse in the new gated residence, located in the prestigious Agios Fylaxis area of Limassol.
+    <title>2 bedroom Semi-detached house in Agios Athanasios with private pool</title>
+    <description>An exclusive 2-bedroom semi-detached house in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-The property offers 2 bedrooms, sea views, a private garden with a swimming pool, and a rooftop garden, providing a high level of privacy and exclusivity. 
-Only two townhouses are available within the development.
+Key features:
+- Semi-detached house, 2-bedroom, 2 bathrooms
+- Covered area approx. 233 m²
+- Private swimming pool
+- Garden
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Agios Athanasios, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-The townhouse features premium-quality finishes, a well-designed layout, and Class A energy efficiency, including solar panels, solar water-heating systems, photovoltaic systems, thermal insulation, and double-glazed windows.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-Underground parking with an electric vehicle charging point and a spacious private storage room are included.
-
-The development is approximately 4 minutes from the highway and 10 minutes from international schools, including Heritage, The Island Private School, and Pascal. 
-A Greek school and kindergarten are within walking distance, while AlphaMega and Lidl supermarkets are around 10 minutes away.
-
-🏡 Property Features — Townhouse No. 1:
-
-🛏 2 bedrooms
-🛁 2 bathrooms
-🌿 Private garden and swimming pool
-🌇 Private rooftop garden: 44 m²
-🚗 Covered parking with EV charging point
-📦 Storage room: 12 m²
-🔨 Completion: November 2026
-📐 Internal area: 106.25 m²
-📐 Verandas: 18.85 m² + 58.2 m²
-📐 Total area: 233 m²</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1842,24 +1579,27 @@ A Greek school and kindergarten are within walking distance, while AlphaMega and
     <rubric>3528</rubric>
     <district>5692</district>
     <price>700000.00</price>
-    <title>2-bedroom penthouse</title>
-    <description>💶 Price: €700,000
-5% VAT may apply to a first property purchase.
-✨ Description:
-High-quality penthouse in the new development, located in Mesa Geitonia, with easy access to Limassol city centre and the highway.
-All residences feature an open-plan living area, covered outdoor spaces, a private storage room, and a dedicated parking space.
-The penthouses occupy the top floor and include a private rooftop garden with either a jacuzzi or swimming pool, an additional bedroom with its own shower room, and a barbecue area.
-🏡 Property Features:
-🛏 2 bedrooms
-🛁 En-suite bathroom in the master bedroom
-🌿 Private rooftop garden with jacuzzi or swimming pool
-🛏 Additional rooftop bedroom with private shower room
-🔥 Barbecue area
-🛋 Ready to move in
-🚗 Covered parking
-📦 Private storage room
-🔨 Year of construction: 2025
-📐 Area: 121 m²</description>
+    <title>2 bedroom Penthouse in Limassol - Mesa Geitonia</title>
+    <description>An exclusive 2-bedroom penthouse in Limassol - Mesa Geitonia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Penthouse, 2-bedroom, 2 bathrooms
+- Covered area approx. 121 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Limassol - Mesa Geitonia, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1895,32 +1635,27 @@ The penthouses occupy the top floor and include a private rooftop garden with ei
     <rubric>3528</rubric>
     <district>5207</district>
     <price>450000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>💶 Price: €450,000
-5% VAT may apply to a first property purchase.
+    <title>2 bedroom Apartment in Agios Athanasios</title>
+    <description>An exclusive 2-bedroom apartment in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-✨ Description:
+Key features:
+- Apartment, 2-bedroom, 2 bathrooms
+- Covered area approx. 115 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Semi-furnished
+- Location: Agios Athanasios, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-Two-bedroom apartments in the modern residence, located in the prestigious area of Limassol.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-The development is situated in a quiet residential neighbourhood and offers panoramic sea views from spacious balconies. It is conveniently located near The Grammar School Limassol, approximately 300 metres away, and a public school, approximately 50 metres away.
-
-The apartments feature high-quality finishes, including 3.10-metre ceilings, a VRV air-conditioning system, water-based underfloor heating, Italian-made kitchens and parquet flooring in the bedrooms.
-
-Each apartment includes covered parking and a private storage room on the ground floor.
-
-🔹 Apartment 204
-Internal area: 90.4 m²
-Two balconies: 26 m²
-Total covered area: 116.4 m²
-Storage room: 4 m²
-1 covered parking space
-
-🛏 2 bedrooms
-🛁 2 bathrooms, including an en-suite bathroom in the master bedroom
-🛋 Ready to move in
-🚗 Covered parking and storage room
-🔨 Year of construction: 2025</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -1956,34 +1691,28 @@ Storage room: 4 m²
     <rubric>3528</rubric>
     <district>5207</district>
     <price>800000.00</price>
-    <title>3-bedroom penthouse</title>
-    <description>💶 Price: €800,000
-5% VAT may apply to a first property purchase.
+    <title>3 bedroom Penthouse in Agios Athanasios</title>
+    <description>An exclusive 3-bedroom penthouse in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-✨ Description:
+Key features:
+- Penthouse, 3-bedroom, 3 bathrooms
+- Covered area approx. 242 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Fireplace
+- Balcony
+- Storage room
+- Covered parking
+- Semi-furnished
+- Location: Agios Athanasios, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-A high-quality penthouse in the modern residence, located in the prestigious Panthea area of Limassol.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-The apartment occupies the top floor and features a private 94 m² rooftop garden with an additional bedroom and en-suite bathroom, sauna, jacuzzi and barbecue area.
-
-Spacious terraces offer panoramic sea views. The property is conveniently located near proximately 300 metres away, and a public school, approximately 50 metres away.
-
-The penthouse is finished to a high standard and includes 3.10-metre ceilings, a VRV air-conditioning system, water-based underfloor heating, Italian-made kitchens and parquet flooring in the bedrooms.
-
-Covered parking and a private storage room are included.
-
-🏡 Property Features:
-
-🛏 3 bedrooms
-🛁 En-suite bathroom in the master bedroom
-🛋 Ready to move in
-🌿 94 m² private rooftop garden with sauna, jacuzzi and barbecue area
-🚗 Covered parking and a 4 m² storage room
-🔨 Year of construction: 2025
-📐 Internal area: 115.7 m²
-📐 Balconies: 32 m²
-📐 Total covered area: 147.7 m²
-🌿 Rooftop garden: 94 m²</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2016,26 +1745,27 @@ Covered parking and a private storage room are included.
     <rubric>3528</rubric>
     <district>5207</district>
     <price>430000.00</price>
-    <title>2-bedroom penthouse</title>
-    <description>Two-bedroom apartments in a new residential development located in the prestigious area of Agios Athanasios, Limassol — a quiet and highly desirable neighbourhood with an excellent location.
+    <title>2 bedroom Penthouse in Agios Athanasios</title>
+    <description>An exclusive 2-bedroom penthouse in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-The project features contemporary architecture, high-quality finishes and rooftop solar panels. 
-It is conveniently situated near The Grammar School and the Mesa Geitonia, Agios Athanasios and Linopetra highway junctions, providing quick access to the motorway and all essential amenities.
+Key features:
+- Penthouse, 2-bedroom, 2 bathrooms
+- Covered area approx. 154 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Agios Athanasios, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-🔹 Apartment 302 — Penthouse, 3rd floor
-Internal area: 75.59 m²
-Covered veranda: 14.8 m²
-Private uncovered rooftop terrace: 49.46 m²
-Covered parking
-Storage room
-Total area: 153.41 m²
-Price: €430,000
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🛏 2 bedrooms
-🛁 2 bathrooms
-📦 Storage room and parking
-🌿 Apartment 302 includes a private rooftop terrace
-🔨 Completion: end of 2027</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>1</negotiable_price>
     <exchange>0</exchange>
@@ -2067,23 +1797,27 @@ Price: €430,000
     <rubric>3528</rubric>
     <district>5207</district>
     <price>295000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>Two-bedroom apartments in a new residential development located in the prestigious area of Agios Athanasios, Limassol — a quiet and highly desirable neighbourhood with an excellent location.
+    <title>2 bedroom Apartment in Agios Athanasios</title>
+    <description>An exclusive 2-bedroom apartment in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-The project features contemporary architecture, high-quality finishes and rooftop solar panels. It is conveniently situated near The Grammar School and the Mesa Geitonia, Agios Athanasios and Linopetra highway junctions, providing quick access to the motorway and all essential amenities.
+Key features:
+- Apartment, 2-bedroom, 2 bathrooms
+- Covered area approx. 104 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Agios Athanasios, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-🔹 Apartment 102 — 1st floor
-Internal area: 75.59 m²
-Covered veranda: 14.8 m²
-Covered parking
-Storage room
-Total area: 103.95 m²
-Price: €295,000
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🛏 2 bedrooms
-🛁 2 bathrooms
-📦 Storage room and parking
-🔨 Completion: end of 2027</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2121,38 +1855,24 @@ Price: €295,000
     <rubric>678</rubric>
     <district>5664</district>
     <price>550000.00</price>
-    <title>3-bedroom detached house</title>
-    <description>✨ Brand new
-💶 3-bedroom house
-📅 Year built: 2026
-⚡️ Energy efficiency: A
-🏠 Area: 240 m²
-📐 Plot area: 267 m²
-🚪 Furnishing: Unfurnished
-🛁 Bathrooms: 2
-⚡️ Energy efficiency: A
-🚘 Parking: Covered
+    <title>3 bedroom Detached house in Ypsonas</title>
+    <description>An exclusive 3-bedroom detached house in Ypsonas, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-🏡 The complex is a 10-minute drive from Limassol. Within easy reach are Lidl, shops, schools, cafes, the sea, and beaches.
+Key features:
+- Detached house, 3-bedroom, 2 bathrooms
+- Covered area approx. 240 m²
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Ypsonas, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-✨ 158 m² + 82 m² covered veranda.
-Spanish ceramic tiles.  
-Quick-Step Belgian laminate flooring.
-High-quality kitchen cabinetry.
-Rehau double-glazed windows.
-Secure entrance doors.
-Solar panels.
-Water softener and filter.
-Gates and parking lighting.
-Intercom.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🌳Green area.
-
-🔥Photovoltaics (low electricity bills).
-
-📍The complex is located in a beautiful and quiet location. Security and privacy for your life in Cyprus.
-
-💶Price: €550,000</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2196,37 +1916,25 @@ Intercom.
     <rubric>3528</rubric>
     <district>5693</district>
     <price>770000.00</price>
-    <title>3-bedroom penthouse</title>
-    <description>💶 3-Bedroom PENTHOUSE
-♻️ Energy Efficiency: A
-🏠 Area: 205.5 m²
-🏢 Floor: 3 + RG
-🚪 Furnishings: Kitchen + Bathroom
-❄️ Air Conditioning: Fully Furnished
-🛁 Bathrooms: 2
-⬆️ Veranda, Elevator, Balcony, Storage.
-🚘 Parking: Covered
+    <title>3 bedroom Penthouse in Limassol - Neapolis</title>
+    <description>An exclusive 3-bedroom penthouse in Limassol - Neapolis, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-🏡 Luxurious 3-bedroom penthouse for sale in the Neapolis area of ​​Limassol.
+Key features:
+- Penthouse, 3-bedroom, 2 bathrooms
+- Covered area approx. 206 m²
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Limassol - Neapolis, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-✨ The apartment is located in a modern building in a popular and convenient location.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
- 🌟 Apartment - 112 m², covered veranda - 31 m², roof garden - 54 m², storage room - 8.5 m².
-Built-in kitchen and wardrobes.
-Air conditioning.
-Solar panels.
-Underfloor heating (water).
-Covered parking.
-
-🏖️ 3-minute walk to the sea and beaches.
-
-🌳 12-minute walk to the park and zoo.
-
-🌅 Roof garden with a beautiful view.
-
-📍Near Alpha Mega and Lidl supermarkets, restaurants, public transportation, sports centers, and a bike path.
-
-💶 Price: € 770,000 (+ VAT 5 %)</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2268,23 +1976,25 @@ Covered parking.
     <rubric>3528</rubric>
     <district>5476</district>
     <price>345000.00</price>
-    <title>3-bedroom apartment</title>
-    <description>Bedrooms: 3
-Bathrooms: 3
-Total area: 144 m²
-Delivery date: September 2027
+    <title>3 bedroom Apartment in Kato Polemidia</title>
+    <description>An exclusive 3-bedroom apartment in Kato Polemidia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Modern architectural design
-Quiet residential area
-Good infrastructure: shops, supermarkets, restaurants, services in walking distance
-High-quality construction
-Contemporary interiors
-Storage room
-Private parking
+Key features:
+- Apartment, 3-bedroom, 3 bathrooms
+- Covered area approx. 144 m²
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Kato Polemidia, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-Price: €345,000 + VAT
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-A modern apartment ideal for families seeking comfortable living in a well-developed residential area. Also a great option for buyers and investors looking for a high-quality property with strong long-term potential.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2327,31 +2037,31 @@ A modern apartment ideal for families seeking comfortable living in a well-devel
     <rubric>678</rubric>
     <district>5385</district>
     <price>8500000.00</price>
-    <title>7-bedroom villa</title>
-    <description>Bedrooms: 7
-Bathrooms: 7
-Total area: 1501 m²
-Delivery date: Q2 2028
+    <title>7 bedroom Villa in Mouttagiaka with private pool</title>
+    <description>An exclusive 7-bedroom villa in Mouttagiaka, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Private infinity pool
-Private garden
-Sea view
-Mountain view
-Sauna
-Gym area
-Cinema room
-BBQ area
-Elevator
-Quiet residential area
-5 minutes to the beach
-Good infrastructure: shops, restaurants, services in walking distance
-Underfloor heating
-Electric shutters
-Private parking
+Key features:
+- Villa, 7-bedroom, 5 bathrooms
+- Covered area approx. 1501 m²
+- Plot approx. 1624 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Alarm
+- Fireplace
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Mouttagiaka, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-Price: €8,500,000
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-An ultra-luxury villa ideal for buyers seeking maximum space, privacy, and premium lifestyle features. Perfect for those looking for an exclusive residence with panoramic views and top-tier amenities in a prestigious area.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2386,24 +2096,26 @@ An ultra-luxury villa ideal for buyers seeking maximum space, privacy, and premi
     <rubric>3528</rubric>
     <district>5688</district>
     <price>521000.00</price>
-    <title>3-bedroom apartment</title>
-    <description>Bedrooms: 3
-Bathrooms: 3
-Total area: 130 m²
-Delivery date: October 2027
+    <title>3 bedroom Apartment in Limassol - Kapsalos</title>
+    <description>An exclusive 3-bedroom apartment in Limassol - Kapsalos, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Pool in the complex
-BBQ area
-City location
-Good infrastructure: shops, restaurants, schools in walking distance
-Underfloor heating
-VRV air conditioning system
-Storage room
-Private parking
+Key features:
+- Apartment, 3-bedroom, 3 bathrooms
+- Covered area approx. 130 m²
+- Private swimming pool
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Limassol - Kapsalos, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-Price: from €521,000
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-A spacious apartment ideal for families seeking comfortable urban living in a well-developed area. Also a strong option for buyers looking for a modern property with solid investment potential.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2446,33 +2158,25 @@ A spacious apartment ideal for families seeking comfortable urban living in a we
     <rubric>3528</rubric>
     <district>5459</district>
     <price>785000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>🏡✨ 🌊 Coastal Living in One of Limassol’s Most Prestigious Areas
+    <title>2 bedroom Apartment in Germasogeia</title>
+    <description>An exclusive 2-bedroom apartment in Germasogeia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-A stylish 2-bedroom apartment is available for sale in a brand-new contemporary residential development, just a short walk from the seafront.
+Key features:
+- Apartment, 2-bedroom
+- Covered area approx. 109 m²
+- Private swimming pool
+- Elevator
+- Alarm
+- Balcony
+- Covered parking
+- Location: Germasogeia, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-✨ Property Features:
-▫️ 2 Bedrooms
-▫️ Coverea area 80sqm + covered veranda 29sqm
-▫️ 4th Floor
-▫️ VRV Air Conditioning System
-▫️ Natural Wood Parquet Flooring in Bedrooms
-▫️ Smart Home System
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-📍 Prime Location Benefits:
-— Walking distance to the beach
-— Close to top restaurants, cafés, and shops
-— Easy access to Limassol’s business district
-— One of the city&apos;s most sought-after residential areas
-
-Residents will enjoy access to a swimming pool, beautifully landscaped common areas, private parking, and storage rooms.
-
-An exceptional opportunity for those seeking comfort, quality, and a premium Mediterranean lifestyle.
-
-💶 Price: €785,000 + VAT
-
-🔑 Delivery: Q1 2027
-📱 For more information, floor plans, and availability, contact us.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2501,31 +2205,24 @@ An exceptional opportunity for those seeking comfort, quality, and a premium Med
     <rubric>2405</rubric>
     <district>5692</district>
     <price>4878000.00</price>
-    <title>Grade-a office building in limassol 7.38 guaranteed yield</title>
-    <description>🏢 PROJECT MERIDIAN — Grade-A Office Building Investment
-📍 Spyrou Kyprianou Avenue, Limassol
-💶 Price: €4,878,000
-0% VAT · 0% transaction commission — acquisition through an SPV
-💰 Key Investment Highlights:
-✅ Guaranteed lease from the developer: €30,000 per month
-✅ Annual net rental income: €360,000
-✅ Guarantee period: 5 years — the lease agreement is signed upon purchase
-✅ Guaranteed net yield: 7.38% per annum for Years 1–5
-✅ Projected capital appreciation: +25%
-✅ Estimated value increase by completion: +€1,219,500
-✅ 0% VAT and 0% transaction commission through the transfer of SPV shares
-🏢 Property Details:
-4 full-floor office levels
-Each office floor: 195 m² internal area + 15 m² veranda
-Shared rooftop garden: 110 m²
-Covered parking on the first floor: 14 spaces
-A+ energy efficiency
-3.2-metre ceiling height
-Panoramic glazing
-Double-height reception area
-Lift access
-🔨 Status: Off-plan, currently under construction
-📅 Completion: Mid-2028</description>
+    <title>Commercial property in Limassol - Mesa Geitonia</title>
+    <description>An exclusive commercial property in Limassol - Mesa Geitonia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Commercial property
+- Covered area approx. 950 m²
+- Elevator
+- Alarm
+- Balcony
+- Storage room
+- Location: Limassol - Mesa Geitonia, Cyprus
+- Currently under construction
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2559,48 +2256,29 @@ Lift access
     <rubric>678</rubric>
     <district>5317</district>
     <price>2000000.00</price>
-    <title>3-bedroom villa</title>
-    <description>✨ Resale
-📅 Year Built: 2022
-💶 3-Bedroom VILLA
-🏠 Area: 235 m²
-📐 Plot Area: 253 m²
-🏢 Number of Floors: 3
-🚪 Furnished: Fully Furnished
-❄️ Air Conditioning: Fully Furnished
-🛁 Bathrooms: 3
-⬆️ Pool, veranda, storage room, garden.
-🚘 Parking: Covered.
+    <title>3 bedroom Villa in Potamos Germasogeias with private pool</title>
+    <description>An exclusive 3-bedroom villa in Potamos Germasogeias, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-🏡Exclusive 3-bedroom villa for sale in Potamos Germasogeias, Limassol.
+Key features:
+- Villa, 3-bedroom, 3 bathrooms
+- Covered area approx. 235 m²
+- Plot approx. 253 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Potamos Germasogeias, Cyprus
+- Resale
+- Energy efficiency: A
 
-🌟 The villa is located in one of Limassol&apos;s finest gated communities.  A prestigious and quiet location with prestigious neighbors.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-✨ 3 levels.
-Area: 235 sq. m.
-Designer furniture.
-High-quality appliances.
-Italian kitchen.
-VRV air conditioning.
-LED lighting in the living room.
-Smart TV.
-Video surveillance.
-Heated floors.
-
-🔥 Sauna.
-Gym.
-Table tennis.
-Children&apos;s playground.
-
-🏊‍♂️ 2 swimming pools.
-
-🌳Landscaped garden.
-
-🌅 Terrace with BBQ area.
-
-📜 Title deeds.
-
- 💶 Price: €2,000,000 (no VAT)</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2640,27 +2318,27 @@ Children&apos;s playground.
     <rubric>3528</rubric>
     <district>5693</district>
     <price>490000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>✨ Description:
-Two-bedroom apartments in the boutique residence, located in the central Neapolis area of Limassol.
-The development is only 500 metres from the sea, within easy reach of the Molos promenade and Limassol Marina, and close to offices, schools, shops and restaurants.
-The project consists of only 10 apartments across four floors and includes a lift. 
-It features A+ energy efficiency, contemporary minimalist architecture and environmentally friendly materials.
-Residents will enjoy an outdoor swimming pool, jacuzzi and a private landscaped courtyard. 
-Each apartment includes one covered parking space and a separate storage room.
-Underfloor heating is offered as a complimentary upgrade from the developer, providing an estimated saving of €6,000–€10,000.
-🔹 Apartment 303 — 3rd floor
-Internal area: 80 m²
-Covered veranda: 14 m²
-Total covered area: 94 m²
-💶 Price: €490,000
-Price exclude VAT; a reduced 5% VAT rate may apply for a first primary residence.
+    <title>2 bedroom Apartment in Limassol - Neapolis</title>
+    <description>An exclusive 2-bedroom apartment in Limassol - Neapolis, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-🚗 Covered parking and storage room
-🌿 Swimming pool and jacuzzi
-🔥 Complimentary underfloor heating
-⚡ A+ energy efficiency
-🔨 Completion: Q3 2028</description>
+Key features:
+- Apartment, 2-bedroom, 2 bathrooms
+- Covered area approx. 94 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Limassol - Neapolis, Cyprus
+- Currently under construction
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2704,49 +2382,27 @@ Price exclude VAT; a reduced 5% VAT rate may apply for a first primary residence
     <rubric>678</rubric>
     <district>5524</district>
     <price>1383000.00</price>
-    <title>5-bedroom villa</title>
-    <description>✨ Brand New
-📅 Year Built: 2026
-💶 5-Bedroom Villa
-🏠 Area: 486 m²
-🏢 Floor: - 1 + ground floor + 1
-🚪 Furnished: Partially Furnished
-❄️ Air Conditioning: Fully Furnished
-🛁 Bathrooms: 4
-🚘 Parking: Underground
-⬆️ Veranda, Storage Room, Swimming Pool
+    <title>5 bedroom Villa in Zygi with private pool</title>
+    <description>An exclusive 5-bedroom villa in Zygi, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-🏡 5-Bedroom Villa in Zygi, between Limassol and Larnaca
+Key features:
+- Villa, 5-bedroom, 4 bathrooms
+- Covered area approx. 486 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Balcony
+- Storage room
+- Covered parking
+- Semi-furnished
+- Location: Zygi, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-🌟 Luxury Gated Community.  
-Peaceful and quiet location with prestigious neighbors
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-✨ 438 m² + 23 m² covered veranda + 25 m² uncovered veranda
-5 bedrooms
-4 bathrooms
-Partially furnished
-Kitchen cabinetry
-Equipped with Bosch appliances (including dishwasher, dryer, washing machine, refrigerator)
-Laundry room
-VRV air conditioning
-Parking (2 cars)
-Storage room
-
-🔥 Photovoltaics
-Heated floors (water)
-Alarm + cameras
-
-🏊‍♂️ 2 communal swimming pools
-
-🌳 Garden and green area
-
-🏖️ 1-minute walk to the sea and beach
-
-🌅 Sea view
-
-🛳️ 3-minute walk to the marina
-
-💶 Price: € 1.383.000 (+ VAT 5%)</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2789,50 +2445,28 @@ Alarm + cameras
     <rubric>678</rubric>
     <district>5524</district>
     <price>3915000.00</price>
-    <title>6-bedroom villa</title>
-    <description>📅 Completion: IV 2026
-💶 6-bedroom villa
-🏠 Area: 888 m²
-🏢 Floor: - 1 + ground floor + 1
-🚪 Furnished: Fully furnished
-❄️ Air conditioning: Fully furnished
-🛁 Bathrooms: 8
-🚘 Parking: Underground
-⬆️ Veranda, storage room, swimming pool
+    <title>6 bedroom Villa in Zygi with private pool</title>
+    <description>An exclusive 6-bedroom villa in Zygi, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-🏡 6-bedroom villa in Zygi, between Limassol and Larnaca 
+Key features:
+- Villa, 6-bedroom, 5 bathrooms
+- Covered area approx. 888 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Alarm
+- Balcony
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Zygi, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-🌟 Luxury gated community.  
-Peaceful and quiet location with prestigious neighbors
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-✨ 755 m² + 29 m² covered veranda + 104 m² open veranda
-6 bedrooms
-8 bathrooms
-Fully furnished
-Private elevator
-Kitchen cabinetry
-Equipped with Gaggenau appliances (including dishwasher, dryer, washing machine, and refrigerator)
-Villeroy &amp; Boch plumbing
-Laundry room
-VRV air conditioning
-Parking (2 cars)
-Storage room
-
-🔥 Photovoltaics
-Heated floors (water)
-Alarm + cameras
-
-🏊‍♂️ 1 private + 2 shared swimming pools
-
-🌳 Garden and green area
-
-🏖️ 1-minute walk to the sea and beach
-
-🌅 Sea views from all rooms
-
-🛳️ 2-minute walk to the marina
-
-💶 Price: €3.915.000 (+ VAT 5 %)</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2868,48 +2502,27 @@ Alarm + cameras
     <rubric>678</rubric>
     <district>5524</district>
     <price>882000.00</price>
-    <title>6-bedroom maisonette</title>
-    <description>✨ Brand New
-📅 Year Built: 2026
-💶 4 + 2 Bedroom Maisonette
-🏠 Area: 313 m²
-🏢 Floor: - 1 + ground floor + 1
-🚪 Furnished: Partially Furnished
-❄️ Air Conditioning: Fully Furnished
-🛁 Bathrooms: 4
-🚘 Parking: Underground
-⬆️ Veranda, Storage, Swimming Pool
+    <title>6 bedroom Maisonette in Zygi with private pool</title>
+    <description>An exclusive 6-bedroom maisonette in Zygi, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-🏡 4 + 2 Bedroom Maisonette in Zygi, between Limassol and Larnaca
+Key features:
+- Maisonette, 6-bedroom, 4 bathrooms
+- Covered area approx. 313 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Balcony
+- Storage room
+- Covered parking
+- Semi-furnished
+- Location: Zygi, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-🌟 Elite gated community.  Peaceful and quiet location with prestigious neighbors
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-✨ 280 m² + 14 m² covered veranda + 19 m² open veranda
-4 bedrooms
-2 bedrooms on the ground floor
-4 bathrooms
-Kitchen cabinetry
-Equipped with Bosch appliances (including a dishwasher, dryer, washing machine, and refrigerator)
-Laundry room
-VRV air conditioning
-Parking (2 cars)
-Storage room
-
-🔥 Photovoltaics
-Heated floors (water)
-Alarm + cameras
-
-🏊‍♂️ 2 communal swimming pools
-
-🌳 Garden and green area
-
-🏖️ 1-minute walk to the sea and beach
-
-🌅 Sea view from the bedroom and balcony
-
-🛳️ 3-minute walk to the marina
-
-💶 Price:  € 882,000 (+ VAT 5%)</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -2943,34 +2556,31 @@ Alarm + cameras
     <rubric>678</rubric>
     <district>5372</district>
     <price>2000000.00</price>
-    <title>5-bedroom villa</title>
-    <description>✨ Luxury 5-Bedroom Villa with Panoramic Sea Views
+    <title>5 bedroom Villa in Pegeia with private pool</title>
+    <description>An exclusive 5-bedroom villa in Pegeia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-An exceptional contemporary villa completed in 2023, located in the prestigious Coral Bay area. Designed for luxury living, featuring premium finishes, cutting-edge technology, and breathtaking Mediterranean views.
+Key features:
+- Villa, 5-bedroom, 5 bathrooms
+- Covered area approx. 1005 m²
+- Plot approx. 352 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Fireplace
+- Balcony
+- Playroom
+- Attic / loft
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Pegeia, Cyprus
+- Resale
+- Energy efficiency: A
 
-🏡 Property Highlights:
-▪️ 5 Bedrooms
-▪️ 5 Bathrooms
-▪️ 352 m² Covered Area
-▪️ 1,005 m² Plot
-▪️ 102 m² Roof Garden with Jacuzzi
-▪️ Private Heated Swimming Pool (10m x 5m)
-▪️ Panoramic Sea Views
-▪️ Title Deeds Available
-▪️ Underfloor Heating &amp; Central VRF A/C
-▪️ 7kW Photovoltaic System
-▪️ Italian Kitchen (Elmar) &amp; Premium Furniture
-▪️ Smart Face ID Entry System
-▪️ Automatic BBQ Area
-▪️ Miele Laundry Appliances
-▪️ LG OLED 77&quot; TV
-▪️ Covered Parking
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🌴 Exclusive owners&apos; privileges include access to a private beach lounge, perfect for hosting lunches, business meetings, and small conferences. Residents also benefit from dedicated shower facilities after the beach for maximum comfort and convenience.
-
-🌅 A rare opportunity to own a fully completed luxury villa with title deeds in one of Cyprus’ most sought-after coastal destinations.
-
-💶 Price: €2,000,000</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3014,49 +2624,31 @@ An exceptional contemporary villa completed in 2023, located in the prestigious 
     <rubric>678</rubric>
     <district>5588</district>
     <price>780000.00</price>
-    <title>3-bedroom villa</title>
-    <description>🏖️ Introducing Exclusive Beachside Villas in Geroskipou, Paphos
+    <title>3 bedroom Villa in Geroskipou with private pool</title>
+    <description>An exclusive 3-bedroom villa in Geroskipou, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-A brand-new collection of just 15 luxury modern villas located in the prestigious Geroskipou Tourist Area, only 200 meters from the beach.
+Key features:
+- Villa, 3-bedroom
+- Covered area approx. 212 m²
+- Plot approx. 304 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Fireplace
+- Balcony
+- Playroom
+- Attic / loft
+- Storage room
+- Covered parking
+- Fully furnished
+- Location: Geroskipou, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-Designed for buyers seeking a premium coastal lifestyle, The project perfectly combines privacy, comfort, elegant architecture, and contemporary living — all within walking distance to the sea, restaurants, cafes, hotels, and everyday amenities.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🌴 Wake up just moments from the beach and enjoy the very best of Mediterranean living in one of Paphos’ most desirable coastal locations.
-
-Each villa has been carefully designed with spacious interiors, high ceilings, natural light, and seamless indoor-outdoor living, creating the perfect atmosphere for both relaxation and entertaining all year round.
-
-✨ Premium Features Included:
-🏊 Private swimming pool (3m x 6m)
-☀️ 4.8 kW photovoltaic solar system
-🔋 Provision for future battery storage
-❄️ VRV cooling system
-🔥 Water underfloor heating with hydrokit
-💧 Water filtration &amp; softening system
-🔐 Alarm security system
-🚗 Electric entrance gate &amp; EV charger provision
-🪟 Provision for electric curtains &amp; shutters
-🚪 Security entrance lock
-🌿 Spacious outdoor BBQ &amp; entertainment area
-🏡 High ceilings &amp; tall doors throughout
-🛋️ Open-plan living, dining &amp; kitchen area
-♻️ Full thermal insulation — Energy Efficiency Category A
-🪟 Energy-efficient slimline aluminium windows
-🚿 Modern bathrooms with walk-in showers &amp; premium finishes
-🚘 Private parking
-
-📍 Why buyers/investors love Geroskipou &amp; Paphos:
-• One of the most desirable residential areas in Paphos
-• Home to the famous Cabana Beach Club and other beautiful beaches
-• Numerous padel courts, sports clubs &amp; golf courses nearby
-• Relaxed Mediterranean lifestyle with true work-life balance
-• Surrounded by nature, scenic coastal walks &amp; mountain trekking routes
-• Excellent wineries and traditional Cyprus villages within short driving distance
-• International schools, shops &amp; restaurants nearby
-• Only minutes from Paphos International Airport
-
-The project offers a rare opportunity to own a luxury villa just steps from the sea in a high-demand area with exceptional lifestyle and investment potential.
-
-📩 Contact us for prices, floor plans &amp; availability.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3098,26 +2690,29 @@ The project offers a rare opportunity to own a luxury villa just steps from the 
     <rubric>678</rubric>
     <district>5372</district>
     <price>620000.00</price>
-    <title>3-bedroom villa</title>
-    <description>🌊 Luxury 3-Bedroom Villas in Peyia | Near Coral Bay
+    <title>3 bedroom Villa in Pegeia with private pool</title>
+    <description>An exclusive 3-bedroom villa in Pegeia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Introducing an exclusive collection of luxury detached villas in one of the most desirable locations of Peyia, just minutes from Coral Bay and the beach.
+Key features:
+- Villa, 3-bedroom
+- Covered area approx. 123 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Fireplace
+- Balcony
+- Playroom
+- Attic / loft
+- Storage room
+- Covered parking
+- Location: Pegeia, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-✨ Key Features:
-• Private swimming pool (3m x 6m)
-• BBQ area
-• Panoramic sea and city views
-• Private parking
-• Modern open-plan design
-• High-quality construction with antiseismic structure
-• Peaceful surroundings, ideal for relaxation and permanent living
-• Close to beaches, restaurants, shops, and all amenities
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-📍 Prime location in Peyia, near Coral Bay
-🏗️ Delivery: 2027
-
-A perfect choice for permanent residence, holiday home, or investment in one of the most sought-after areas of Paphos.
-📩 Contact us for prices, availability, floor plans, and viewing arrangements.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>1</negotiable_price>
     <exchange>0</exchange>
@@ -3148,42 +2743,30 @@ A perfect choice for permanent residence, holiday home, or investment in one of 
     <rubric>678</rubric>
     <district>5588</district>
     <price>1756000.00</price>
-    <title>6-bedroom villa</title>
-    <description>🏡 START OF SALES — Exclusive Villas &amp; Apartments in Geroskipou, Paphos
+    <title>6 bedroom Villa in Geroskipou with private pool</title>
+    <description>An exclusive 6-bedroom villa in Geroskipou, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Be among the first to secure the best price and choose the best unit in this brand-new premium residential community by a renowned high-end developer known for quality construction, elegant architecture, and exceptional attention to detail.
+Key features:
+- Villa, 6-bedroom, 5 bathrooms
+- Covered area approx. 396 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Alarm
+- Fireplace
+- Balcony
+- Playroom
+- Attic / loft
+- Storage room
+- Covered parking
+- Location: Geroskipou, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-📍 Located in the highly desirable area of Geroskipou — one of the most sought-after residential locations in Paphos — offering the perfect balance of peaceful family living and vibrant coastal lifestyle.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🌿 Designed for families who want to live close to nature while staying connected to everything important, the project combines luxury villas and modern apartments within a beautifully planned green community with open spaces and premium infrastructure.
-
-✨ Lifestyle &amp; Location Advantages:
-• Early launch prices — best investment opportunity
-• First buyers get the best selection of units &amp; views
-• Premium developer with outstanding reputation
-• Walking distance to padel courts &amp; sports facilities
-• Minutes from Cabana Beach and other popular beach clubs
-• Close to schools, shops, restaurants &amp; all amenities
-• Easy access to Paphos centre &amp; highway
-• Peaceful green surroundings ideal for families
-
-🏠 Featured Villa:
-• 6 Bedrooms
-• Plot: 722 m²
-• Covered Area: 286 m²
-• Swimming pool 9x3
-• Roof garden 31 sqm
-• Covered parking 23 sqm
-• Storage room
-• Spacious contemporary design
-• Premium family living concept
-
-💶 Starting from €1,630,500 + VAT
-🛋️ Fully furnished package included as a gift for the buyer.
-
-A rare opportunity to enter one of Paphos’ most promising new communities at launch stage.
-
-📩 Contact us for availability, floor plans &amp; full project presentation.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3220,29 +2803,27 @@ A rare opportunity to enter one of Paphos’ most promising new communities at l
     <rubric>678</rubric>
     <district>5372</district>
     <price>950000.00</price>
-    <title>3-bedroom detached house</title>
-    <description>Luxury 3 bedrooms villa – 5 minutes’ walk to Coral Bay Beach
+    <title>3 bedroom Detached house in Pegeia with private pool</title>
+    <description>An exclusive 3-bedroom detached house in Pegeia, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-✨ Highlights of the Community
-✔ Just a few minutes from Coral Bay beach
-✔ Private gated complex with 24/7 CCTV
-✔ 40-meter river-style pool
-✔ Kids’ pool and playground
-✔ Clubhouse with lounge and BBQ area
-✔ Sports zone, yoga deck &amp; outdoor fitness
-✔ Beautifully landscaped areas and walking paths
+Key features:
+- Detached house, 3-bedroom
+- Covered area approx. 197 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Balcony
+- Playroom
+- Attic / loft
+- Storage room
+- Location: Pegeia, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-🔥Special NEW  OFFER
-💶 €1,054,000 €950,000 
-✔ 3 bedrooms
-✔ Total covered 197 m²
-✔ Delivery Date Q1 2027
-✔ High-quality finishes, stone and wood accents, and elegant interiors
-📎Options with private pools, gardens, roof terraces, and additional 
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-This property offers a high-yield, short-term rental potential, making it an ideal choice for investors looking to maximize returns quickly. With strong demand in the market, this is a profitable and secure investment for both experienced and first-time investors
-
-Contact us</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3272,46 +2853,30 @@ Contact us</description>
     <rubric>678</rubric>
     <district>5588</district>
     <price>560000.00</price>
-    <title>3-bedroom detached house</title>
-    <description>🚨 NEW LAUNCH | Luxury Villas in Geroskipou, Paphos🚨
+    <title>3 bedroom Detached house in Geroskipou with private pool</title>
+    <description>An exclusive 3-bedroom detached house in Geroskipou, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Discover an exclusive collection of contemporary luxury villas in one of Paphos&apos; most desirable residential locations.
+Key features:
+- Detached house, 3-bedroom
+- Covered area approx. 174 m²
+- Plot approx. 290 m²
+- Private swimming pool
+- Garden
+- Alarm
+- Fireplace
+- Balcony
+- Playroom
+- Attic / loft
+- Storage room
+- Covered parking
+- Location: Geroskipou, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-✨ Starting from €560,000 + VAT
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🏡 Villa Features:
-▪️ 3 Bedrooms
-▪️ 3 Bathrooms
-▪️ 185 m² Covered Area
-▪️ 289 m² Plot
-▪️ Covered Parking
-▪️ Spacious Covered Verandas
-
-Premium Specifications Included:
-❄️ VRV Cooling System
-🔥 Underfloor Heating
-🔐 Alarm System
-🚗 Electric Entrance Gate
-🍖 Barbecue Area
-
-📍 Prime location in Geroskipou, close to the beach, Paphos city centre, Elea Golf Resort, schools, shops, and all everyday amenities.
-
-A rare opportunity to invest in one of the fastest-growing and most desirable areas of Paphos.
-
-📍 Why Geroskipou?
-
-Geroskipou is one of the strongest investment locations in Paphos, offering an exceptional lifestyle and excellent long-term value.
-✔️ Minutes from the beautiful beaches and beach clubs of Geroskipou
-✔️ Close to LUMIO Private School
-✔️ Just a short drive to Neapolis University Pafos
-✔️ Next to Elea Golf Resort and other renowned golf courses
-✔️ Modern padel courts, sports facilities, cafés and restaurants nearby
-✔️ Only 10 minutes from Paphos International Airport
-✔️ Easy access to Paphos city centre and the motorway
-
-Whether you&apos;re looking for a permanent residence, a holiday home, or a high-potential investment, Geroskipou continues to be one of the best places to buy property in Cyprus.
-
-📩 Contact us today for availability, floor plans, and a private presentation.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3347,29 +2912,27 @@ Whether you&apos;re looking for a permanent residence, a holiday home, or a high
     <rubric>3528</rubric>
     <district>5716</district>
     <price>450000.00</price>
-    <title>3-bedroom apartment</title>
-    <description>📍 Apartment is located in a calm, non-tourist area that offers a peaceful atmosphere and beautiful views from both the offices and apartments. At the same time, it’s just a short walk from key spots in Paphos 
+    <title>3 bedroom Apartment in Paphos - Universal</title>
+    <description>An exclusive 3-bedroom apartment in Paphos - Universal, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-Advantages of choice:
-🔜Ready to move in (brand new)
-✓ Rooftop swimming pool and BBQ area 
-✓ Location
-✓ Quality in details
+Key features:
+- Apartment, 3-bedroom
+- Covered area approx. 122 m²
+- Private swimming pool
+- Elevator
+- Alarm
+- Balcony
+- Playroom
+- Covered parking
+- Unfurnished
+- Location: Paphos - Universal, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-Apartment:
-✓ 3 Bedrooms
-✓ 2 Bathrooms
-✓ Total Size: 122 sqm
-✓ Double Glazing thermal aluminum
-✓ Underfloor Heating
-✓ Italian design Furniture
-✓ Smart home systems &amp; CCTV
-✓ Electric car chargers provision
-✓ Forward design and layouts for lasting relevance and style
-✓ Covered parking 
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-SPECIAL OFFER (to end of July)
-💶 €450,000 plus vat</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3405,22 +2968,24 @@ SPECIAL OFFER (to end of July)
     <rubric>3528</rubric>
     <district>5716</district>
     <price>279000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>🔥 Keys – September 2026
+    <title>2 bedroom Apartment in Paphos - Universal</title>
+    <description>An exclusive 2-bedroom apartment in Paphos - Universal, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-📍 Geroskipou — a prime residential area close to NOVA School, Pilates and yoga studios, cafés, and restaurants.
+Key features:
+- Apartment, 2-bedroom, 2 bathrooms
+- Covered area approx. 101 m²
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Location: Paphos - Universal, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
 
-✨ Property Features
-🛏 2 bedrooms with a large balcony
-🏢 2nd floor
-📐 98 m² with high ceilings
-❄️ Air conditioning in all rooms
-🔥 Underfloor heating
-🔒 Gated complex with video intercom
-📦 Private storage room
-🚗 Covered parking with provision for electric vehicle charging
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-A great opportunity for modern living in one of the most desirable areas near Paphos.</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3454,65 +3019,29 @@ A great opportunity for modern living in one of the most desirable areas near Pa
     <rubric>3528</rubric>
     <district>5207</district>
     <price>499000.00</price>
-    <title>2-bedroom apartment</title>
-    <description>Luxury Apartment for Sale in IMANI Well-Being Residences, Limassol
+    <title>2 bedroom Apartment in Agios Athanasios</title>
+    <description>An exclusive 2-bedroom apartment in Agios Athanasios, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
 
-IMANI is a new premium residential development in the prestigious area of Agios Athanasios, Limassol. The project combines contemporary architecture, landscaped green spaces and an extensive wellness infrastructure designed for comfortable modern living.
+Key features:
+- Apartment, 2-bedroom, 2 bathrooms
+- Covered area approx. 116 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Alarm
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Unfurnished
+- Location: Agios Athanasios, Cyprus
+- Currently under construction
+- Energy efficiency: A
 
-This is more than just a residence — it is a private lifestyle environment created for families, professionals and investors who value comfort, privacy and high-quality amenities.
+Presented by our agency. Contact us for viewings, floor plans and full price list.
 
-🌿 Complex Highlights:
-
-Apartments with city, pool, park and panoramic sea views
-Contemporary architecture and premium-quality finishes
-Outdoor and indoor swimming pools
-SPA center, sauna, cold plunge and massage room
-Fully equipped gym and functional training zone
-Yoga and stretching area
-Coworking and event spaces
-Cinema and multi-purpose room
-Cafe and bar
-Children’s playground
-Green park, herbal garden and rooftop gardens
-Underground parking
-24/7 security and professional property management
-
-📍 Location
-
-IMANI is located in Agios Athanasios, one of Limassol’s most desirable residential districts. The project offers convenient access to the highway, international schools, supermarkets, medical centers, sports facilities and the city center.
-
-The sea is approximately 15 minutes away, while Limassol Marina can be reached in around 18 minutes.
-
-💎 Why Buy?
-
-One of the most in-demand apartment types in the development
-Premium wellness-focused residential concept
-Suitable for permanent residence or investment
-Strong rental potential in a prestigious Limassol area
-Modern infrastructure for living, work and leisure
-Completion scheduled for Q2 2029
-
-Luxury 2-Bedroom Apartment in IMANI, Agios Athanasios
-
-A stylish two-bedroom apartment for sale in the premium IMANI Well-Being Residences development in Limassol.
-
-🏠 Apartment Features:
-
-Spacious internal area: 89 m²
-Large covered terrace: 27 m²
-Total covered area: 116 m²
-2 comfortable bedrooms
-Contemporary and practical layout
-City view
-Premium-quality finishes
-Underground parking
-Located on the first floor
-
-💰 Price: €499,000 + VAT
-
-This apartment represents one of the most popular property formats in the project and is ideally suited for comfortable family living, long-term rental or capital investment.
-
-Ref: 29072601RB</description>
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
@@ -3557,35 +3086,29 @@ Ref: 29072601RB</description>
     <rubric>3528</rubric>
     <district>5693</district>
     <price>2500000.00</price>
-    <title>3-bedroom apartment</title>
-    <description>Luxury Apartment for Sale in Trilogy Limassol Seafront
-Trilogy is the new icon of Limassol: two luxurious towers on the first sea line with breathtaking views of the Mediterranean coast. This is more than just a home — it’s a lifestyle in the very heart of the city, where the sea, business district, and entertainment come together.
-🌊 Complex Highlights:
-Apartments with panoramic sea views
-Modern layouts, premium quality, and design standards
-Private residents-only areas: swimming pools, fitness centers, SPA, playgrounds, and gardens
-Public plaza with restaurants, bars, and boutiques
-24/7 security and concierge service
-Underground parking
-Infrastructure for both work and leisure — all in one place
-📍 Location
-Trilogy is located on Limassol’s famous seafront promenade, surrounded by the city’s top beaches, restaurants, and business centers.
-💎 Why Buy?
-Premium development by Cyprus’ leading real estate developer
-A unique seafront investment opportunity
-Ideal for both personal use and rental income
-Luxury 3-Bedroom Apartment in the East Tower — Trilogy Limassol Seafront
-A prestigious apartment for sale in the exclusive Trilogy Limassol Seafront complex, situated on the first sea line in the heart of Limassol.
-🏠 Apartment Features:
-Spacious internal area: 137 m²
-Large covered terrace: 25 m²
-3 bedrooms with panoramic windows and stunning views of the Mediterranean Sea and mountains
-Contemporary layout and premium-quality finishes
-1 covered parking space included
-Located on a high floor
-💰 Price: €2,500,000
-This apartment is a rare offering for connoisseurs of luxury and comfort, perfectly suited for both living and investment.
-Ref: 01092025ML</description>
+    <title>3 bedroom Apartment in Limassol - Neapolis</title>
+    <description>An exclusive 3-bedroom apartment in Limassol - Neapolis, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Apartment, 3-bedroom, 2 bathrooms
+- Covered area approx. 162 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Alarm
+- Balcony
+- Playroom
+- Storage room
+- Covered parking
+- Semi-furnished
+- Location: Limassol - Neapolis, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>1</negotiable_price>
     <exchange>0</exchange>
@@ -3630,22 +3153,27 @@ Ref: 01092025ML</description>
     <rubric>3528</rubric>
     <district>5174</district>
     <price>850000.00</price>
-    <title>3-bedroom apartment</title>
-    <description>A brand-new duplex apartment with magnificent sea views in the prestigious Coralli Shore Habitat complex, located in the Agios Tychonas area, just 300 meters from the sea and close to St. Raphael Marina.
-The complex features well-developed infrastructure and a high level of comfort: the territory includes landscaped gardens, walking paths and relaxation areas, as well as concierge service and 24-hour security. Residents can enjoy swimming pools and a children’s playground. The property offers panoramic views of the Mediterranean Sea, the St. Raphael yacht club, and the Amara Hotel.
-The apartment is completely new and has never been lived in.
-Layout
-On one level there is a spacious central living room with a beautiful terrace, a kitchen, and a guest bathroom.
-On the other level there are three bedrooms, two bathrooms, and a private terrace with stunning views.
-Apartment Features
-Duplex layout
-2 balconies / terraces
-3 bathrooms
-Large living area
-Magnificent panoramic view
-Storage room
-2 parking spaces
-This apartment is an excellent choice both for comfortable seaside living and as an investment in prestigious Limassol real estate.</description>
+    <title>3 bedroom Apartment in Agios Tychon</title>
+    <description>An exclusive 3-bedroom apartment in Agios Tychon, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
+
+Key features:
+- Apartment, 3-bedroom, 3 bathrooms
+- Covered area approx. 198 m²
+- Private swimming pool
+- Garden
+- Elevator
+- Balcony
+- Storage room
+- Covered parking
+- Semi-furnished
+- Location: Agios Tychon, Cyprus
+- Brand new, ready to move in
+- Energy efficiency: A
+
+Presented by our agency. Contact us for viewings, floor plans and full price list.
+
+A.P ONE ISLAND ESTATES
+Reg. 1216 | Lic 627</description>
     <phone_hide>0</phone_hide>
     <negotiable_price>0</negotiable_price>
     <exchange>0</exchange>
