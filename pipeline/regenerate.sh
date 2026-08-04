@@ -14,7 +14,17 @@ python3 sel_pick.py     # normalized.json -> selection.json  (5 per developer, p
 python3 generate.py     # -> bazaraki.xml  (bazaraki format; Pafilia images point to ../images/*.jpg)
 
 cp bazaraki.xml ..      # publish into the repo root (the file bazaraki fetches)
+
+# Enforce ALL bazaraki rules before publishing (auto-fix images, then hard-validate).
+# set -e aborts the publish if any blocking rule still fails.
+python3 validate_feed.py --fix
+python3 validate_feed.py
+
 rm -f aristo.xml leptos.xml pafilia.json
+echo
+echo "WARNING: this rebuild emits ONLY the developer-feed + manual ads. It does NOT include"
+echo "         the 30 hand-curated er-* Limassol/Paphos ads appended on 2026-08-04 — those live"
+echo "         only in the committed ../bazaraki.xml. Do not overwrite the root file blindly."
 echo
 echo "Rebuilt ../bazaraki.xml. Review, then from the repo root:"
 echo "  git add -A && git commit -m 'update feed' && git push"
