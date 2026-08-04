@@ -3263,46 +3263,6 @@ Reg. 1216 | Lic 627</description>
     <geometry></geometry>
   </list-item>
   <list-item>
-    <external_id>er-3000</external_id>
-    <images>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-3000-1.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-3000-2.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-3000-3.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-3000-4.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-3000-5.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-3000-6.jpg</list-item>
-    </images>
-    <status>active</status>
-    <rubric>3528</rubric>
-    <district>5682</district>
-    <price>290000.00</price>
-    <title>1 bedroom Apartment in Limassol</title>
-    <description>An exclusive 1-bedroom apartment in Limassol, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
-
-Key features:
-- Apartment, 1-bedroom
-- Balcony
-- Location: Limassol, Cyprus
-- Brand new, ready to move in
-- Energy efficiency: rating in progress
-
-Presented by our agency. Contact us for viewings, floor plans and full price list.
-
-A.P ONE ISLAND ESTATES
-Reg. 1216 | Lic 627</description>
-    <phone_hide>0</phone_hide>
-    <negotiable_price>0</negotiable_price>
-    <exchange>0</exchange>
-    <attrs>
-      <type>5</type>
-      <number-of-bedrooms>1</number-of-bedrooms>
-      <condition>10</condition>
-      <energy-efficiency>90</energy-efficiency>
-      <must-haves>7</must-haves>
-    </attrs>
-    <geometry></geometry>
-  </list-item>
-  <list-item>
     <external_id>er-3042</external_id>
     <images>
       <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-3042-1.jpg</list-item>
@@ -3321,6 +3281,8 @@ Reg. 1216 | Lic 627</description>
 
 Key features:
 - Villa, 3-bedroom
+- Covered area approx. 134 m²
+- Plot approx. 205 m²
 - Garden
 - Location: Limassol, Cyprus
 - Brand new, ready to move in
@@ -3339,6 +3301,8 @@ Reg. 1216 | Lic 627</description>
       <condition>10</condition>
       <energy-efficiency>10</energy-efficiency>
       <must-haves>2</must-haves>
+      <area>134</area>
+      <plot-area>205</plot-area>
     </attrs>
     <geometry></geometry>
   </list-item>
@@ -3383,44 +3347,6 @@ Reg. 1216 | Lic 627</description>
       <area>55</area>
     </attrs>
     <geometry><latitude>34.701370478323746</latitude><longitude>33.085884545754276</longitude></geometry>
-  </list-item>
-  <list-item>
-    <external_id>er-2983</external_id>
-    <images>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-2983-1.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-2983-2.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-2983-3.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2c-er-2983-4.jpg</list-item>
-    </images>
-    <status>active</status>
-    <rubric>3528</rubric>
-    <district>5689</district>
-    <price>489000.00</price>
-    <title>2 bedroom Apartment in Limassol</title>
-    <description>An exclusive 2-bedroom apartment in Limassol, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
-
-Key features:
-- Apartment, 2-bedroom
-- Balcony
-- Location: Limassol, Cyprus
-- Brand new, ready to move in
-- Energy efficiency: rating in progress
-
-Presented by our agency. Contact us for viewings, floor plans and full price list.
-
-A.P ONE ISLAND ESTATES
-Reg. 1216 | Lic 627</description>
-    <phone_hide>0</phone_hide>
-    <negotiable_price>0</negotiable_price>
-    <exchange>0</exchange>
-    <attrs>
-      <type>5</type>
-      <number-of-bedrooms>2</number-of-bedrooms>
-      <condition>10</condition>
-      <energy-efficiency>90</energy-efficiency>
-      <must-haves>7</must-haves>
-    </attrs>
-    <geometry></geometry>
   </list-item>
   <list-item>
     <external_id>er-2997</external_id>
@@ -3811,46 +3737,6 @@ Reg. 1216 | Lic 627</description>
     <geometry></geometry>
   </list-item>
   <list-item>
-    <external_id>er-3052</external_id>
-    <images>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-3052-1.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-3052-2.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-3052-3.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-3052-4.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-3052-5.jpg</list-item>
-      <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-3052-6.jpg</list-item>
-    </images>
-    <status>active</status>
-    <rubric>3528</rubric>
-    <district>5716</district>
-    <price>270000.00</price>
-    <title>1 bedroom Apartment in Paphos</title>
-    <description>An exclusive 1-bedroom apartment in Paphos, Cyprus, a modern high-specification property ideal for both comfortable living and investment.
-
-Key features:
-- Apartment, 1-bedroom
-- Balcony
-- Location: Paphos, Cyprus
-- Brand new, ready to move in
-- Energy efficiency: A
-
-Presented by our agency. Contact us for viewings, floor plans and full price list.
-
-A.P ONE ISLAND ESTATES
-Reg. 1216 | Lic 627</description>
-    <phone_hide>0</phone_hide>
-    <negotiable_price>0</negotiable_price>
-    <exchange>0</exchange>
-    <attrs>
-      <type>5</type>
-      <number-of-bedrooms>1</number-of-bedrooms>
-      <condition>10</condition>
-      <energy-efficiency>10</energy-efficiency>
-      <must-haves>7</must-haves>
-    </attrs>
-    <geometry></geometry>
-  </list-item>
-  <list-item>
     <external_id>er-2685</external_id>
     <images>
       <list-item>https://raw.githubusercontent.com/rostivanich/bazaraki-feed/main/images/baz2-er-2685-1.jpg</list-item>
@@ -4202,6 +4088,8 @@ Reg. 1216 | Lic 627</description>
 
 Key features:
 - Villa, 3-bedroom
+- Covered area approx. 133 m²
+- Plot approx. 230 m²
 - Private swimming pool
 - Garden
 - Location: Chloraka, Cyprus
@@ -4221,6 +4109,8 @@ Reg. 1216 | Lic 627</description>
       <condition>10</condition>
       <energy-efficiency>10</energy-efficiency>
       <must-haves>1,2</must-haves>
+      <area>133</area>
+      <plot-area>230</plot-area>
     </attrs>
     <geometry></geometry>
   </list-item>

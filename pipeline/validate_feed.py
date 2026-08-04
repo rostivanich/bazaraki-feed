@@ -20,7 +20,7 @@ E7  description   present, ≤ 10000 chars.
 E8  images        0–16 entries; EVERY url must END in .jpg / .jpeg / .png
                   (bazaraki validates by file extension → .webp/.gif/&type=1 are rejected).
 E9  attrs         present with the required keys for the rubric:
-                  678 & 3528 → type, number-of-bedrooms, condition, energy-efficiency.
+                  678 & 3528 → type, number-of-bedrooms, condition, energy-efficiency, area.
 W1  house rule    title/description should NOT name a developer or complex/project
                   (buyers would bypass the agency). Reported as a WARNING, not a block.
 ─────────────────────────────────────────────────────────────────────────────────────
@@ -32,8 +32,9 @@ XML = os.path.join(os.path.dirname(__file__), "..", "bazaraki.xml")
 
 VALID_RUBRICS = {"678", "3528", "681", "3529", "2405"}          # houses/apts sale + rent + commercial
 IMG_OK = (".jpg", ".jpeg", ".png")
-REQUIRED_ATTRS = {"678": {"type", "number-of-bedrooms", "condition", "energy-efficiency"},
-                  "3528": {"type", "number-of-bedrooms", "condition", "energy-efficiency"}}
+# bazaraki REQUIRES "area" (rejects the ad with: Field "attrs" errors: Attribute "area" is required).
+REQUIRED_ATTRS = {"678": {"type", "number-of-bedrooms", "condition", "energy-efficiency", "area"},
+                  "3528": {"type", "number-of-bedrooms", "condition", "energy-efficiency", "area"}}
 TITLE_STOP = re.compile(r"(€|\$|£|\beur\b|\bfor sale\b|\bcheap\b|\burgent\b|\bprice\b|\+?\d[\d ]{6,}\d)", re.I)
 
 # Known developer + complex/project brand words (house-rule leak check). Town/village
