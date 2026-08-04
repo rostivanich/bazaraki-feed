@@ -19,6 +19,7 @@ cp bazaraki.xml ..      # publish into the repo root (the file bazaraki fetches)
 # set -e aborts the publish if any blocking rule still fails.
 python3 validate_feed.py --fix
 python3 validate_feed.py
+python3 check_photos.py   # blocks if any developer logo / blank graphic is used as a photo
 
 rm -f aristo.xml leptos.xml pafilia.json
 echo
